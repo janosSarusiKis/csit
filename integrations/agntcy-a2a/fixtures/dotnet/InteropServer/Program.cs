@@ -4,6 +4,7 @@
 using A2A;
 using A2A.AspNetCore;
 using AgentTaskStatus = A2A.TaskStatus;
+using Microsoft.AspNetCore.Server.Kestrel.Core;
 using Microsoft.Extensions.DependencyInjection;
 using System.Text;
 using System.Text.Json;
@@ -21,6 +22,9 @@ internal static class Program
 
     private static bool UsesRest(string protocol) =>
         string.Equals(protocol, "rest", StringComparison.OrdinalIgnoreCase);
+
+    private static bool UsesGrpc(string protocol) =>
+        string.Equals(protocol, "grpc", StringComparison.OrdinalIgnoreCase);
 
     private static JsonSerializerOptions CreateRestCompatJsonOptions()
     {
@@ -77,22 +81,62 @@ internal static class Program
     {
         var options = ServerOptions.Parse(args);
 
-        if (!UsesJsonRpc(options.Protocol) && !UsesRest(options.Protocol))
+        if (!UsesJsonRpc(options.Protocol) && !UsesRest(options.Protocol) && !UsesGrpc(options.Protocol))
         {
             throw new ArgumentException($"unsupported protocol: {options.Protocol}");
         }
 
+        if (UsesGrpc(options.Protocol) && options.GrpcPort is null)
+        {
+            throw new ArgumentException("--grpc-port is required when --protocol=grpc");
+        }
+
         var baseUrl = $"http://127.0.0.1:{options.Port}";
         var builder = WebApplication.CreateBuilder(args);
-        builder.WebHost.UseUrls(baseUrl);
 
-        var agentCard = InteropAgent.BuildAgentCard(baseUrl, options.Protocol, extended: false);
+        if (UsesGrpc(options.Protocol))
+        {
+            // Serve the agent card / health over HTTP/1 on the main port, and gRPC (HTTP/2, h2c)
+            // on the dedicated gRPC port advertised in the card.
+            builder.WebHost.ConfigureKestrel(kestrel =>
+            {
+                kestrel.ListenLocalhost(options.Port, listen => listen.Protocols = HttpProtocols.Http1);
+                kestrel.ListenLocalhost(options.GrpcPort!.Value, listen => listen.Protocols = HttpProtocols.Http2);
+            });
+        }
+        else
+        {
+            builder.WebHost.UseUrls(baseUrl);
+        }
+
+        var agentCard = InteropAgent.BuildAgentCard(baseUrl, options.Protocol, extended: false, grpcPort: options.GrpcPort);
+        var extendedCard = InteropAgent.BuildAgentCard(baseUrl, options.Protocol, extended: true, grpcPort: options.GrpcPort);
         builder.Services.AddA2AAgent<InteropAgent>(agentCard);
 
+        if (UsesGrpc(options.Protocol))
+        {
+            builder.Services.AddA2AGrpc();
+
+            // MapGrpcA2A resolves the request handler from DI, so decorate it here to serve the
+            // extended agent card (the JSON-RPC/REST paths wrap it explicitly below instead).
+            builder.Services.AddSingleton<IA2ARequestHandler>(sp =>
+                new ExtendedCardRequestHandler(ActivatorUtilities.CreateInstance<A2AServer>(sp), extendedCard));
+        }
+
         var app = builder.Build();
+
+        if (UsesGrpc(options.Protocol))
+        {
+            app.MapGet("/health", () => Results.Ok(new { status = "ok" }));
+            app.MapGrpcA2A();
+            app.MapWellKnownAgentCard(agentCard);
+            app.Run();
+            return;
+        }
+
         var requestHandler = new ExtendedCardRequestHandler(
             app.Services.GetRequiredService<IA2ARequestHandler>(),
-            InteropAgent.BuildAgentCard(baseUrl, options.Protocol, extended: true));
+            extendedCard);
         if (UsesJsonRpc(options.Protocol))
         {
             app.Use(async (context, next) =>
@@ -389,25 +433,43 @@ internal sealed class InteropAgent : IAgentHandler
         return eventQueue.EnqueueStatusUpdateAsync(update, cancellationToken).AsTask();
     }
 
-    public static AgentCard BuildAgentCard(string baseUrl, string protocol, bool extended)
+    public static AgentCard BuildAgentCard(string baseUrl, string protocol, bool extended, int? grpcPort = null)
     {
         var usesRest = string.Equals(protocol, "rest", StringComparison.OrdinalIgnoreCase);
+        var usesGrpc = string.Equals(protocol, "grpc", StringComparison.OrdinalIgnoreCase);
+
+        var (name, agentInterface) = usesGrpc
+            ? ("CSIT DotNet gRPC Agent", new AgentInterface
+            {
+                // gRPC interfaces advertise a scheme-less host:port authority, matching the other SDKs' fixtures.
+                Url = $"127.0.0.1:{grpcPort}",
+                ProtocolBinding = "GRPC",
+                ProtocolVersion = "1.0",
+            })
+            : usesRest
+                ? ("CSIT DotNet HTTP+JSON Agent", new AgentInterface
+                {
+                    Url = $"{baseUrl}/rest",
+                    ProtocolBinding = "HTTP+JSON",
+                    ProtocolVersion = "1.0",
+                })
+                : ("CSIT DotNet JSON-RPC Agent", new AgentInterface
+                {
+                    Url = $"{baseUrl}/rpc",
+                    ProtocolBinding = "JSONRPC",
+                    ProtocolVersion = "1.0",
+                });
 
         return new AgentCard
         {
-            Name = usesRest ? "CSIT DotNet HTTP+JSON Agent" : "CSIT DotNet JSON-RPC Agent",
+            Name = name,
             Description = extended
                 ? "DotNet interoperability fixture for CSIT (extended)"
                 : "DotNet interoperability fixture for CSIT",
             Version = "1.0.0-preview",
             SupportedInterfaces =
             [
-                new AgentInterface
-                {
-                    Url = usesRest ? $"{baseUrl}/rest" : $"{baseUrl}/rpc",
-                    ProtocolBinding = usesRest ? "HTTP+JSON" : "JSONRPC",
-                    ProtocolVersion = "1.0",
-                },
+                agentInterface,
             ],
             Capabilities = new AgentCapabilities
             {
@@ -571,10 +633,13 @@ internal sealed class ServerOptions
 
     public required string Protocol { get; init; }
 
+    public int? GrpcPort { get; init; }
+
     public static ServerOptions Parse(string[] args)
     {
         var port = 19093;
         var protocol = "jsonrpc";
+        int? grpcPort = null;
 
         for (var index = 0; index < args.Length; index++)
         {
@@ -588,12 +653,16 @@ internal sealed class ServerOptions
                     index++;
                     protocol = args[index];
                     break;
+                case "--grpc-port":
+                    index++;
+                    grpcPort = int.Parse(args[index], System.Globalization.CultureInfo.InvariantCulture);
+                    break;
                 default:
                     break;
             }
         }
 
-        return new ServerOptions { Port = port, Protocol = protocol };
+        return new ServerOptions { Port = port, Protocol = protocol, GrpcPort = grpcPort };
     }
 }
 

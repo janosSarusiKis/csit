@@ -20,7 +20,7 @@ var _ = ginkgo.Describe("Rust+.NET", ginkgo.Ordered, ginkgo.ContinueOnFailure, g
 	var binaries rustDotNetFixtureBinaries
 
 	runtime := newInteropSuiteRuntime()
-	protocols := []transportProtocol{transportJSONRPC, transportREST}
+	protocols := []transportProtocol{transportJSONRPC, transportREST, transportGRPC}
 	fixtures := []interopSuiteFixtureSpec{
 		{
 			label:    "dotnet",
@@ -48,6 +48,20 @@ var _ = ginkgo.Describe("Rust+.NET", ginkgo.Ordered, ginkgo.ContinueOnFailure, g
 			protocol: transportREST,
 			start: func() (*fixtureProcess, string, error) {
 				return startRustFixture(binaries.rustAssets(), findFreePort(), transportREST)
+			},
+		},
+		{
+			label:    "dotnet",
+			protocol: transportGRPC,
+			start: func() (*fixtureProcess, string, error) {
+				return startDotNetFixture(binaries.dotNetAssets(), findFreePort(), transportGRPC)
+			},
+		},
+		{
+			label:    "rust",
+			protocol: transportGRPC,
+			start: func() (*fixtureProcess, string, error) {
+				return startRustFixture(binaries.rustAssets(), findFreePort(), transportGRPC)
 			},
 		},
 	}

@@ -9,6 +9,7 @@ using System.Net.Http.Headers;
 using System.Net.ServerSentEvents;
 using System.Runtime.CompilerServices;
 using A2A;
+using A2A.Grpc;
 
 namespace InteropProbe;
 
@@ -423,12 +424,13 @@ internal static class Program
         SendMessageRequest request,
         bool returnImmediately)
     {
-        if (!UsesJsonRpcCompat(card))
+        if (UsesRest(card))
         {
             return await PostRestAsync<JsonNode, SendMessageResponse>(card, "/message:send", BuildRestSendMessagePayload(request)).ConfigureAwait(false);
         }
 
-        if (!returnImmediately)
+        // gRPC natively carries SendMessageConfiguration (incl. returnImmediately); only JSON-RPC needs the raw-payload compat below.
+        if (!returnImmediately || UsesGrpc(card))
         {
             return await client!.SendMessageAsync(request).ConfigureAwait(false);
         }
@@ -465,10 +467,16 @@ internal static class Program
 
     private static async Task<List<AgentTask>> ListTasksAsync(IA2AClient? client, AgentCard card, ListTasksRequest request)
     {
-        if (!UsesJsonRpcCompat(card))
+        if (UsesRest(card))
         {
             var restResponse = await GetRestAsync<ListTasksResponse>(card, BuildListTasksPath(request)).ConfigureAwait(false);
             return restResponse.Tasks;
+        }
+
+        if (UsesGrpc(card))
+        {
+            var grpcResponse = await client!.ListTasksAsync(request).ConfigureAwait(false);
+            return grpcResponse.Tasks;
         }
 
         var rpcResponse = await SendJsonRpcAsync<CompatibleListTasksResponse>(card, "ListTasks", request).ConfigureAwait(false);
@@ -480,13 +488,19 @@ internal static class Program
         AgentCard card,
         CreateTaskPushNotificationConfigRequest request)
     {
-        if (!UsesJsonRpcCompat(card))
+        if (UsesRest(card))
         {
             return ToCompatibleTaskPushNotificationConfig(
                 await PostRestAsync<PushNotificationConfig, TaskPushNotificationConfig>(
                     card,
                     $"/tasks/{Uri.EscapeDataString(request.TaskId)}/pushNotificationConfigs",
                     request.Config).ConfigureAwait(false));
+        }
+
+        if (UsesGrpc(card))
+        {
+            return ToCompatibleTaskPushNotificationConfig(
+                await client!.CreateTaskPushNotificationConfigAsync(request).ConfigureAwait(false));
         }
 
         // Flat-format servers expect the flattened shape; the .NET server expects the nested SDK request.
@@ -545,12 +559,18 @@ internal static class Program
         AgentCard card,
         GetTaskPushNotificationConfigRequest request)
     {
-        if (!UsesJsonRpcCompat(card))
+        if (UsesRest(card))
         {
             return ToCompatibleTaskPushNotificationConfig(
                 await GetRestAsync<TaskPushNotificationConfig>(
                     card,
                     $"/tasks/{Uri.EscapeDataString(request.TaskId)}/pushNotificationConfigs/{Uri.EscapeDataString(request.Id)}").ConfigureAwait(false));
+        }
+
+        if (UsesGrpc(card))
+        {
+            return ToCompatibleTaskPushNotificationConfig(
+                await client!.GetTaskPushNotificationConfigAsync(request).ConfigureAwait(false));
         }
 
         object payload = ServerUsesFlatPushConfig(card)
@@ -565,12 +585,18 @@ internal static class Program
         AgentCard card,
         ListTaskPushNotificationConfigRequest request)
     {
-        if (!UsesJsonRpcCompat(card))
+        if (UsesRest(card))
         {
             var restResponse = await GetRestAsync<ListTaskPushNotificationConfigResponse>(
                 card,
                 BuildListPushConfigsPath(request)).ConfigureAwait(false);
             return (restResponse.Configs ?? []).Select(ToCompatibleTaskPushNotificationConfig).ToList();
+        }
+
+        if (UsesGrpc(card))
+        {
+            var grpcResponse = await client!.ListTaskPushNotificationConfigAsync(request).ConfigureAwait(false);
+            return (grpcResponse.Configs ?? []).Select(ToCompatibleTaskPushNotificationConfig).ToList();
         }
 
         object listParams = ServerUsesFlatPushConfig(card)
@@ -599,12 +625,18 @@ internal static class Program
         AgentCard card,
         DeleteTaskPushNotificationConfigRequest request)
     {
-        if (!UsesJsonRpcCompat(card))
+        if (UsesRest(card))
         {
             await SendRestAsync(
                 HttpMethod.Delete,
                 card,
                 $"/tasks/{Uri.EscapeDataString(request.TaskId)}/pushNotificationConfigs/{Uri.EscapeDataString(request.Id)}").ConfigureAwait(false);
+            return;
+        }
+
+        if (UsesGrpc(card))
+        {
+            await client!.DeleteTaskPushNotificationConfigAsync(request).ConfigureAwait(false);
             return;
         }
 
@@ -624,6 +656,11 @@ internal static class Program
             return new A2AClient(new Uri(agentInterface.Url));
         }
 
+        if (string.Equals(agentInterface.ProtocolBinding, "GRPC", StringComparison.OrdinalIgnoreCase))
+        {
+            return new A2AGrpcClient(GrpcInterfaceUri(agentInterface));
+        }
+
         if (string.Equals(agentInterface.ProtocolBinding, "HTTP+JSON", StringComparison.OrdinalIgnoreCase))
         {
             return null;
@@ -632,9 +669,22 @@ internal static class Program
         throw new InvalidOperationException($"agent card did not advertise a supported interface: {agentInterface.ProtocolBinding}");
     }
 
+    private static Uri GrpcInterfaceUri(AgentInterface agentInterface)
+    {
+        // gRPC interfaces are advertised as a scheme-less host:port authority; GrpcChannel needs a scheme.
+        var url = agentInterface.Url;
+        if (!url.StartsWith("http://", StringComparison.OrdinalIgnoreCase)
+            && !url.StartsWith("https://", StringComparison.OrdinalIgnoreCase))
+        {
+            url = "http://" + url;
+        }
+
+        return new Uri(url);
+    }
+
     private static async Task<AgentCard> GetExtendedAgentCardAsync(IA2AClient? client, AgentCard card)
     {
-        if (UsesJsonRpcCompat(card))
+        if (!UsesRest(card))
         {
             return await client!.GetExtendedAgentCardAsync(new GetExtendedAgentCardRequest()).ConfigureAwait(false);
         }
@@ -653,7 +703,7 @@ internal static class Program
 
     private static async Task<AgentTask> GetTaskAsync(IA2AClient? client, AgentCard card, GetTaskRequest request)
     {
-        if (UsesJsonRpcCompat(card))
+        if (!UsesRest(card))
         {
             return await client!.GetTaskAsync(request).ConfigureAwait(false);
         }
@@ -663,7 +713,7 @@ internal static class Program
 
     private static async Task<AgentTask> CancelTaskAsync(IA2AClient? client, AgentCard card, CancelTaskRequest request)
     {
-        if (UsesJsonRpcCompat(card))
+        if (!UsesRest(card))
         {
             return await client!.CancelTaskAsync(request).ConfigureAwait(false);
         }
@@ -676,7 +726,7 @@ internal static class Program
 
     private static IAsyncEnumerable<StreamResponse> SendStreamingMessageAsync(IA2AClient? client, AgentCard card, SendMessageRequest request)
     {
-        if (UsesJsonRpcCompat(card))
+        if (!UsesRest(card))
         {
             return client!.SendStreamingMessageAsync(request);
         }
@@ -1022,6 +1072,16 @@ internal static class Program
     private static bool UsesJsonRpcCompat(AgentCard card)
     {
         return string.Equals(GetPrimaryInterface(card).ProtocolBinding, "JSONRPC", StringComparison.OrdinalIgnoreCase);
+    }
+
+    private static bool UsesRest(AgentCard card)
+    {
+        return string.Equals(GetPrimaryInterface(card).ProtocolBinding, "HTTP+JSON", StringComparison.OrdinalIgnoreCase);
+    }
+
+    private static bool UsesGrpc(AgentCard card)
+    {
+        return string.Equals(GetPrimaryInterface(card).ProtocolBinding, "GRPC", StringComparison.OrdinalIgnoreCase);
     }
 
     private static AgentInterface GetPrimaryInterface(AgentCard card)

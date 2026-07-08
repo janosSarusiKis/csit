@@ -19,7 +19,7 @@ var _ = ginkgo.Describe("Python+.NET", ginkgo.Ordered, ginkgo.ContinueOnFailure,
 	)
 
 	runtime := newInteropSuiteRuntime()
-	protocols := []transportProtocol{transportJSONRPC, transportREST}
+	protocols := []transportProtocol{transportJSONRPC, transportREST, transportGRPC}
 	fixtures := []interopSuiteFixtureSpec{
 		{
 			label:    "python",
@@ -47,6 +47,20 @@ var _ = ginkgo.Describe("Python+.NET", ginkgo.Ordered, ginkgo.ContinueOnFailure,
 			protocol: transportREST,
 			start: func() (*fixtureProcess, string, error) {
 				return startDotNetFixture(dotNetAssets, findFreePort(), transportREST)
+			},
+		},
+		{
+			label:    "python",
+			protocol: transportGRPC,
+			start: func() (*fixtureProcess, string, error) {
+				return startPythonFixture(pythonAssets, findFreePort(), transportGRPC)
+			},
+		},
+		{
+			label:    "dotnet",
+			protocol: transportGRPC,
+			start: func() (*fixtureProcess, string, error) {
+				return startDotNetFixture(dotNetAssets, findFreePort(), transportGRPC)
 			},
 		},
 	}

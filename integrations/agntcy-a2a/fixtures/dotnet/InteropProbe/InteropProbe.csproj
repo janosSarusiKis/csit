@@ -7,6 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="A2A" Version="1.0.0-preview2" />
+    <PackageReference Include="A2A" Version="1.0.0-preview3" />
+    <PackageReference Include="A2A.Grpc" Version="1.0.0-preview3" />
   </ItemGroup>
 </Project>

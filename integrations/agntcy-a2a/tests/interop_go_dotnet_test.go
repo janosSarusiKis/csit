@@ -18,7 +18,7 @@ var _ = ginkgo.Describe("Go+.NET", ginkgo.Ordered, ginkgo.ContinueOnFailure, gin
 	)
 
 	runtime := newInteropSuiteRuntime()
-	protocols := []transportProtocol{transportJSONRPC, transportREST}
+	protocols := []transportProtocol{transportJSONRPC, transportREST, transportGRPC}
 	fixtures := []interopSuiteFixtureSpec{
 		{
 			label:    "go",
@@ -46,6 +46,20 @@ var _ = ginkgo.Describe("Go+.NET", ginkgo.Ordered, ginkgo.ContinueOnFailure, gin
 			protocol: transportREST,
 			start: func() (*fixtureProcess, string, error) {
 				return startDotNetFixture(dotNetAssets, findFreePort(), transportREST)
+			},
+		},
+		{
+			label:    "go",
+			protocol: transportGRPC,
+			start: func() (*fixtureProcess, string, error) {
+				return startGoFixture(goAssets, findFreePort(), transportGRPC)
+			},
+		},
+		{
+			label:    "dotnet",
+			protocol: transportGRPC,
+			start: func() (*fixtureProcess, string, error) {
+				return startDotNetFixture(dotNetAssets, findFreePort(), transportGRPC)
 			},
 		},
 	}

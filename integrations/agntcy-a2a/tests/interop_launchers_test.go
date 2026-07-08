@@ -330,7 +330,7 @@ func startRustFixture(binaries fixtureBinaries, port int, protocol transportProt
 
 func startDotNetFixture(binaries dotNetFixtureBinaries, port int, protocol transportProtocol) (*fixtureProcess, string, error) {
 	baseURL := fmt.Sprintf("http://127.0.0.1:%d", port)
-	args, _ := protocolFixtureArgs(port, protocol)
+	args, grpcAddress := protocolFixtureArgs(port, protocol)
 	process, err := startFixtureProcess(
 		fmt.Sprintf("dotnet-%s-server", protocol),
 		componentRoot(),
@@ -340,6 +340,12 @@ func startDotNetFixture(binaries dotNetFixtureBinaries, port int, protocol trans
 	)
 	if err != nil {
 		return nil, "", err
+	}
+	if grpcAddress != "" {
+		if err := waitForTCPListener(grpcAddress, process.logs); err != nil {
+			_ = process.stop()
+			return nil, "", fmt.Errorf("wait for dotnet-%s-server listener: %w", protocol, err)
+		}
 	}
 
 	return process, baseURL, nil

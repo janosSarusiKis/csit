@@ -12,13 +12,16 @@ var _ = ginkgo.Describe(".NET", ginkgo.Ordered, ginkgo.ContinueOnFailure, ginkgo
 	var dotNetAssets dotNetFixtureBinaries
 
 	runtime := newInteropSuiteRuntime()
-	protocols := []transportProtocol{transportJSONRPC, transportREST}
+	protocols := []transportProtocol{transportJSONRPC, transportREST, transportGRPC}
 	fixtures := []interopSuiteFixtureSpec{
 		{label: "dotnet", protocol: transportJSONRPC, start: func() (*fixtureProcess, string, error) {
 			return startDotNetFixture(dotNetAssets, findFreePort(), transportJSONRPC)
 		}},
 		{label: "dotnet", protocol: transportREST, start: func() (*fixtureProcess, string, error) {
 			return startDotNetFixture(dotNetAssets, findFreePort(), transportREST)
+		}},
+		{label: "dotnet", protocol: transportGRPC, start: func() (*fixtureProcess, string, error) {
+			return startDotNetFixture(dotNetAssets, findFreePort(), transportGRPC)
 		}},
 	}
 
