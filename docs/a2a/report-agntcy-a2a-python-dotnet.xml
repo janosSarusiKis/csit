@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-  <testsuites tests="192" disabled="168" errors="0" failures="1" time="65.521100593">
-      <testsuite name="A2A Interop Suite" package="/home/runner/work/csit/csit/integrations/agntcy-a2a/tests" tests="192" disabled="0" skipped="168" errors="0" failures="1" time="65.521100593" timestamp="2026-07-08T09:57:54">
+  <testsuites tests="192" disabled="168" errors="0" failures="0" time="46.192342431">
+      <testsuite name="A2A Interop Suite" package="/home/runner/work/csit/csit/integrations/agntcy-a2a/tests" tests="192" disabled="0" skipped="168" errors="0" failures="0" time="46.192342431" timestamp="2026-07-08T11:34:17">
           <properties>
-              <property name="SuiteSucceeded" value="false"></property>
+              <property name="SuiteSucceeded" value="true"></property>
               <property name="SuiteHasProgrammaticFocus" value="false"></property>
               <property name="SpecialSuiteFailureReason" value=""></property>
               <property name="SuiteLabels" value="[]"></property>
               <property name="SuiteSemVerConstraints" value="[]"></property>
               <property name="SuiteComponentSemVerConstraints" value="[]"></property>
-              <property name="RandomSeed" value="1783504674"></property>
+              <property name="RandomSeed" value="1783510457"></property>
               <property name="RandomizeAllSpecs" value="false"></property>
               <property name="LabelFilter" value="suite-python-dotnet"></property>
               <property name="SemVerFilter" value=""></property>
@@ -24,77 +24,113 @@
               <property name="ParallelTotal" value="1"></property>
               <property name="OutputInterceptorMode" value=""></property>
           </properties>
-          <testcase name="[It] Rust+Python jsonrpc Rust→Python task-streaming [suite-rust-python, jsonrpc, rust-python, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
+          <testcase name="[It] .NET jsonrpc .NET→.NET task-streaming [suite-self-dotnet, jsonrpc, dotnet-dotnet, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
               <skipped message="skipped"></skipped>
           </testcase>
-          <testcase name="[It] Rust+Python jsonrpc Rust→Python task-lifecycle [suite-rust-python, jsonrpc, rust-python, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
+          <testcase name="[It] .NET jsonrpc .NET→.NET task-lifecycle [suite-self-dotnet, jsonrpc, dotnet-dotnet, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
               <skipped message="skipped"></skipped>
           </testcase>
-          <testcase name="[It] Rust+Python jsonrpc Rust→Python push-config [suite-rust-python, jsonrpc, rust-python, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
+          <testcase name="[It] .NET jsonrpc .NET→.NET push-config [suite-self-dotnet, jsonrpc, dotnet-dotnet, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
               <skipped message="skipped"></skipped>
           </testcase>
-          <testcase name="[It] Rust+Python jsonrpc Rust→Python scenario-parity [suite-rust-python, jsonrpc, rust-python, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
+          <testcase name="[It] .NET jsonrpc .NET→.NET scenario-parity [suite-self-dotnet, jsonrpc, dotnet-dotnet, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
               <skipped message="skipped"></skipped>
           </testcase>
-          <testcase name="[It] Rust+Python jsonrpc Python→Rust task-streaming [suite-rust-python, jsonrpc, python-rust, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
+          <testcase name="[It] .NET rest .NET→.NET task-streaming [suite-self-dotnet, rest, dotnet-dotnet, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
               <skipped message="skipped"></skipped>
           </testcase>
-          <testcase name="[It] Rust+Python jsonrpc Python→Rust task-lifecycle [suite-rust-python, jsonrpc, python-rust, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
+          <testcase name="[It] .NET rest .NET→.NET task-lifecycle [suite-self-dotnet, rest, dotnet-dotnet, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
               <skipped message="skipped"></skipped>
           </testcase>
-          <testcase name="[It] Rust+Python jsonrpc Python→Rust push-config [suite-rust-python, jsonrpc, python-rust, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
+          <testcase name="[It] .NET rest .NET→.NET push-config [suite-self-dotnet, rest, dotnet-dotnet, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
               <skipped message="skipped"></skipped>
           </testcase>
-          <testcase name="[It] Rust+Python jsonrpc Python→Rust scenario-parity [suite-rust-python, jsonrpc, python-rust, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
+          <testcase name="[It] .NET rest .NET→.NET scenario-parity [suite-self-dotnet, rest, dotnet-dotnet, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
               <skipped message="skipped"></skipped>
           </testcase>
-          <testcase name="[It] Rust+Python rest Rust→Python task-streaming [suite-rust-python, rest, rust-python, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
+          <testcase name="[It] .NET grpc .NET→.NET task-streaming [suite-self-dotnet, grpc, dotnet-dotnet, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
               <skipped message="skipped"></skipped>
           </testcase>
-          <testcase name="[It] Rust+Python rest Rust→Python task-lifecycle [suite-rust-python, rest, rust-python, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
+          <testcase name="[It] .NET grpc .NET→.NET task-lifecycle [suite-self-dotnet, grpc, dotnet-dotnet, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
               <skipped message="skipped"></skipped>
           </testcase>
-          <testcase name="[It] Rust+Python rest Rust→Python push-config [suite-rust-python, rest, rust-python, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
+          <testcase name="[It] .NET grpc .NET→.NET push-config [suite-self-dotnet, grpc, dotnet-dotnet, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
               <skipped message="skipped"></skipped>
           </testcase>
-          <testcase name="[It] Rust+Python rest Rust→Python scenario-parity [suite-rust-python, rest, rust-python, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
+          <testcase name="[It] .NET grpc .NET→.NET scenario-parity [suite-self-dotnet, grpc, dotnet-dotnet, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
               <skipped message="skipped"></skipped>
           </testcase>
-          <testcase name="[It] Rust+Python rest Python→Rust task-streaming [suite-rust-python, rest, python-rust, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
+          <testcase name="[It] Python+.NET jsonrpc Python→.NET task-streaming [suite-python-dotnet, jsonrpc, python-dotnet, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="passed" time="18.367925934">
+              <system-err>&gt; Enter [BeforeAll] Python+.NET - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_python_dotnet_test.go:103 @ 07/08/26 11:34:17.562&#xA;&lt; Exit [BeforeAll] Python+.NET - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_python_dotnet_test.go:103 @ 07/08/26 11:34:35.174 (17.612s)&#xA;&gt; Enter [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:35.174&#xA;&lt; Exit [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:35.93 (756ms)&#xA;</system-err>
           </testcase>
-          <testcase name="[It] Rust+Python rest Python→Rust task-lifecycle [suite-rust-python, rest, python-rust, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
+          <testcase name="[It] Python+.NET jsonrpc Python→.NET task-lifecycle [suite-python-dotnet, jsonrpc, python-dotnet, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="passed" time="0.561232144">
+              <system-err>&gt; Enter [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:35.93&#xA;&lt; Exit [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:36.492 (561ms)&#xA;</system-err>
           </testcase>
-          <testcase name="[It] Rust+Python rest Python→Rust push-config [suite-rust-python, rest, python-rust, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
+          <testcase name="[It] Python+.NET jsonrpc Python→.NET push-config [suite-python-dotnet, jsonrpc, python-dotnet, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="passed" time="0.511175239">
+              <system-err>&gt; Enter [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:36.492&#xA;&lt; Exit [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:37.003 (511ms)&#xA;</system-err>
           </testcase>
-          <testcase name="[It] Rust+Python rest Python→Rust scenario-parity [suite-rust-python, rest, python-rust, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
+          <testcase name="[It] Python+.NET jsonrpc Python→.NET scenario-parity [suite-python-dotnet, jsonrpc, python-dotnet, behavior-parity]" classname="A2A Interop Suite" status="passed" time="0.862579688">
+              <system-err>&gt; Enter [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:37.003&#xA;&lt; Exit [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:37.866 (863ms)&#xA;</system-err>
           </testcase>
-          <testcase name="[It] Rust+Python grpc Rust→Python task-streaming [suite-rust-python, grpc, rust-python, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
+          <testcase name="[It] Python+.NET jsonrpc .NET→Python task-streaming [suite-python-dotnet, jsonrpc, dotnet-python, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="passed" time="0.535837309">
+              <system-err>&gt; Enter [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:37.866&#xA;&lt; Exit [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:38.402 (536ms)&#xA;</system-err>
           </testcase>
-          <testcase name="[It] Rust+Python grpc Rust→Python task-lifecycle [suite-rust-python, grpc, rust-python, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
+          <testcase name="[It] Python+.NET jsonrpc .NET→Python task-lifecycle [suite-python-dotnet, jsonrpc, dotnet-python, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="passed" time="0.394242794">
+              <system-err>&gt; Enter [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:38.402&#xA;&lt; Exit [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:38.796 (394ms)&#xA;</system-err>
           </testcase>
-          <testcase name="[It] Rust+Python grpc Rust→Python push-config [suite-rust-python, grpc, rust-python, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
+          <testcase name="[It] Python+.NET jsonrpc .NET→Python push-config [suite-python-dotnet, jsonrpc, dotnet-python, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="passed" time="0.37295143">
+              <system-err>&gt; Enter [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:38.796&#xA;&lt; Exit [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:39.169 (373ms)&#xA;</system-err>
           </testcase>
-          <testcase name="[It] Rust+Python grpc Rust→Python scenario-parity [suite-rust-python, grpc, rust-python, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
+          <testcase name="[It] Python+.NET jsonrpc .NET→Python scenario-parity [suite-python-dotnet, jsonrpc, dotnet-python, behavior-parity]" classname="A2A Interop Suite" status="passed" time="0.711671253">
+              <system-err>&gt; Enter [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:39.169&#xA;&lt; Exit [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:39.881 (712ms)&#xA;</system-err>
           </testcase>
-          <testcase name="[It] Rust+Python grpc Python→Rust task-streaming [suite-rust-python, grpc, python-rust, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
+          <testcase name="[It] Python+.NET rest Python→.NET task-streaming [suite-python-dotnet, rest, python-dotnet, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="passed" time="0.608354373">
+              <system-err>&gt; Enter [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:39.881&#xA;&lt; Exit [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:40.489 (608ms)&#xA;</system-err>
           </testcase>
-          <testcase name="[It] Rust+Python grpc Python→Rust task-lifecycle [suite-rust-python, grpc, python-rust, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
+          <testcase name="[It] Python+.NET rest Python→.NET task-lifecycle [suite-python-dotnet, rest, python-dotnet, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="passed" time="0.515304862">
+              <system-err>&gt; Enter [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:40.489&#xA;&lt; Exit [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:41.005 (515ms)&#xA;</system-err>
           </testcase>
-          <testcase name="[It] Rust+Python grpc Python→Rust push-config [suite-rust-python, grpc, python-rust, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
+          <testcase name="[It] Python+.NET rest Python→.NET push-config [suite-python-dotnet, rest, python-dotnet, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="passed" time="0.504426684">
+              <system-err>&gt; Enter [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:41.005&#xA;&lt; Exit [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:41.509 (504ms)&#xA;</system-err>
           </testcase>
-          <testcase name="[It] Rust+Python grpc Python→Rust scenario-parity [suite-rust-python, grpc, python-rust, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
+          <testcase name="[It] Python+.NET rest Python→.NET scenario-parity [suite-python-dotnet, rest, python-dotnet, behavior-parity]" classname="A2A Interop Suite" status="passed" time="0.869311156">
+              <system-err>&gt; Enter [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:41.509&#xA;&lt; Exit [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:42.379 (869ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] Python+.NET rest .NET→Python task-streaming [suite-python-dotnet, rest, dotnet-python, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="passed" time="0.358519217">
+              <system-err>&gt; Enter [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:42.379&#xA;&lt; Exit [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:42.737 (358ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] Python+.NET rest .NET→Python task-lifecycle [suite-python-dotnet, rest, dotnet-python, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="passed" time="0.388774985">
+              <system-err>&gt; Enter [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:42.737&#xA;&lt; Exit [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:43.126 (389ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] Python+.NET rest .NET→Python push-config [suite-python-dotnet, rest, dotnet-python, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="passed" time="0.355145662">
+              <system-err>&gt; Enter [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:43.126&#xA;&lt; Exit [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:43.481 (355ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] Python+.NET rest .NET→Python scenario-parity [suite-python-dotnet, rest, dotnet-python, behavior-parity]" classname="A2A Interop Suite" status="passed" time="0.691175262">
+              <system-err>&gt; Enter [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:43.481&#xA;&lt; Exit [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:44.173 (691ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] Python+.NET grpc Python→.NET task-streaming [suite-python-dotnet, grpc, python-dotnet, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="passed" time="0.669394068">
+              <system-err>&gt; Enter [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:44.173&#xA;&lt; Exit [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:44.842 (669ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] Python+.NET grpc Python→.NET task-lifecycle [suite-python-dotnet, grpc, python-dotnet, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="passed" time="0.59520631">
+              <system-err>&gt; Enter [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:44.842&#xA;&lt; Exit [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:45.437 (595ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] Python+.NET grpc Python→.NET push-config [suite-python-dotnet, grpc, python-dotnet, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="passed" time="0.472927521">
+              <system-err>&gt; Enter [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:45.437&#xA;&lt; Exit [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:45.91 (473ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] Python+.NET grpc Python→.NET scenario-parity [suite-python-dotnet, grpc, python-dotnet, behavior-parity]" classname="A2A Interop Suite" status="passed" time="0.861116313">
+              <system-err>&gt; Enter [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:45.91&#xA;&lt; Exit [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:46.772 (861ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] Python+.NET grpc .NET→Python task-streaming [suite-python-dotnet, grpc, dotnet-python, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="passed" time="0.386183662">
+              <system-err>&gt; Enter [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:46.772&#xA;&lt; Exit [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:47.158 (386ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] Python+.NET grpc .NET→Python task-lifecycle [suite-python-dotnet, grpc, dotnet-python, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="passed" time="0.453932538">
+              <system-err>&gt; Enter [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:47.158&#xA;&lt; Exit [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:47.612 (454ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] Python+.NET grpc .NET→Python push-config [suite-python-dotnet, grpc, dotnet-python, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="passed" time="0.37826508">
+              <system-err>&gt; Enter [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:47.612&#xA;&lt; Exit [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:47.99 (378ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] Python+.NET grpc .NET→Python scenario-parity [suite-python-dotnet, grpc, dotnet-python, behavior-parity]" classname="A2A Interop Suite" status="passed" time="15.760305439">
+              <system-err>&gt; Enter [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:47.99&#xA;&lt; Exit [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 11:34:48.7 (709ms)&#xA;&gt; Enter [AfterAll] Python+.NET - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_python_dotnet_test.go:116 @ 07/08/26 11:34:48.7&#xA;&lt; Exit [AfterAll] Python+.NET - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_python_dotnet_test.go:116 @ 07/08/26 11:35:03.751 (15.051s)&#xA;</system-err>
           </testcase>
           <testcase name="[It] Rust+.NET jsonrpc .NET→Rust task-streaming [suite-rust-dotnet, jsonrpc, dotnet-rust, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
               <skipped message="skipped"></skipped>
@@ -168,259 +204,6 @@
           <testcase name="[It] Rust+.NET grpc Rust→.NET scenario-parity [suite-rust-dotnet, grpc, rust-dotnet, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
               <skipped message="skipped"></skipped>
           </testcase>
-          <testcase name="[It] .NET jsonrpc .NET→.NET task-streaming [suite-self-dotnet, jsonrpc, dotnet-dotnet, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] .NET jsonrpc .NET→.NET task-lifecycle [suite-self-dotnet, jsonrpc, dotnet-dotnet, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] .NET jsonrpc .NET→.NET push-config [suite-self-dotnet, jsonrpc, dotnet-dotnet, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] .NET jsonrpc .NET→.NET scenario-parity [suite-self-dotnet, jsonrpc, dotnet-dotnet, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] .NET rest .NET→.NET task-streaming [suite-self-dotnet, rest, dotnet-dotnet, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] .NET rest .NET→.NET task-lifecycle [suite-self-dotnet, rest, dotnet-dotnet, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] .NET rest .NET→.NET push-config [suite-self-dotnet, rest, dotnet-dotnet, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] .NET rest .NET→.NET scenario-parity [suite-self-dotnet, rest, dotnet-dotnet, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] .NET grpc .NET→.NET task-streaming [suite-self-dotnet, grpc, dotnet-dotnet, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] .NET grpc .NET→.NET task-lifecycle [suite-self-dotnet, grpc, dotnet-dotnet, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] .NET grpc .NET→.NET push-config [suite-self-dotnet, grpc, dotnet-dotnet, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] .NET grpc .NET→.NET scenario-parity [suite-self-dotnet, grpc, dotnet-dotnet, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Python jsonrpc Python→Python task-streaming [suite-self-python, jsonrpc, python-python, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Python jsonrpc Python→Python task-lifecycle [suite-self-python, jsonrpc, python-python, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Python jsonrpc Python→Python push-config [suite-self-python, jsonrpc, python-python, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Python jsonrpc Python→Python scenario-parity [suite-self-python, jsonrpc, python-python, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Python rest Python→Python task-streaming [suite-self-python, rest, python-python, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Python rest Python→Python task-lifecycle [suite-self-python, rest, python-python, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Python rest Python→Python push-config [suite-self-python, rest, python-python, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Python rest Python→Python scenario-parity [suite-self-python, rest, python-python, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Python grpc Python→Python task-streaming [suite-self-python, grpc, python-python, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Python grpc Python→Python task-lifecycle [suite-self-python, grpc, python-python, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Python grpc Python→Python push-config [suite-self-python, grpc, python-python, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Python grpc Python→Python scenario-parity [suite-self-python, grpc, python-python, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust jsonrpc Rust→Rust task-streaming [suite-self-rust, jsonrpc, rust-rust, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust jsonrpc Rust→Rust task-lifecycle [suite-self-rust, jsonrpc, rust-rust, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust jsonrpc Rust→Rust push-config [suite-self-rust, jsonrpc, rust-rust, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust jsonrpc Rust→Rust scenario-parity [suite-self-rust, jsonrpc, rust-rust, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust rest Rust→Rust task-streaming [suite-self-rust, rest, rust-rust, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust rest Rust→Rust task-lifecycle [suite-self-rust, rest, rust-rust, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust rest Rust→Rust push-config [suite-self-rust, rest, rust-rust, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust rest Rust→Rust scenario-parity [suite-self-rust, rest, rust-rust, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust grpc Rust→Rust task-streaming [suite-self-rust, grpc, rust-rust, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust grpc Rust→Rust task-lifecycle [suite-self-rust, grpc, rust-rust, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust grpc Rust→Rust push-config [suite-self-rust, grpc, rust-rust, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust grpc Rust→Rust scenario-parity [suite-self-rust, grpc, rust-rust, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go jsonrpc Go→Rust task-streaming [suite-rust-go, jsonrpc, go-rust, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go jsonrpc Go→Rust task-lifecycle [suite-rust-go, jsonrpc, go-rust, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go jsonrpc Go→Rust push-config [suite-rust-go, jsonrpc, go-rust, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go jsonrpc Go→Rust scenario-parity [suite-rust-go, jsonrpc, go-rust, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go jsonrpc Rust→Go task-streaming [suite-rust-go, jsonrpc, rust-go, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go jsonrpc Rust→Go task-lifecycle [suite-rust-go, jsonrpc, rust-go, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go jsonrpc Rust→Go push-config [suite-rust-go, jsonrpc, rust-go, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go jsonrpc Rust→Go scenario-parity [suite-rust-go, jsonrpc, rust-go, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go rest Go→Rust task-streaming [suite-rust-go, rest, go-rust, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go rest Go→Rust task-lifecycle [suite-rust-go, rest, go-rust, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go rest Go→Rust push-config [suite-rust-go, rest, go-rust, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go rest Go→Rust scenario-parity [suite-rust-go, rest, go-rust, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go rest Rust→Go task-streaming [suite-rust-go, rest, rust-go, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go rest Rust→Go task-lifecycle [suite-rust-go, rest, rust-go, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go rest Rust→Go push-config [suite-rust-go, rest, rust-go, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go rest Rust→Go scenario-parity [suite-rust-go, rest, rust-go, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go grpc Go→Rust task-streaming [suite-rust-go, grpc, go-rust, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go grpc Go→Rust task-lifecycle [suite-rust-go, grpc, go-rust, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go grpc Go→Rust push-config [suite-rust-go, grpc, go-rust, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go grpc Go→Rust scenario-parity [suite-rust-go, grpc, go-rust, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go grpc Rust→Go task-streaming [suite-rust-go, grpc, rust-go, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go grpc Rust→Go task-lifecycle [suite-rust-go, grpc, rust-go, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go grpc Rust→Go push-config [suite-rust-go, grpc, rust-go, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Rust+Go grpc Rust→Go scenario-parity [suite-rust-go, grpc, rust-go, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
-              <skipped message="skipped"></skipped>
-          </testcase>
-          <testcase name="[It] Python+.NET jsonrpc Python→.NET task-streaming [suite-python-dotnet, jsonrpc, python-dotnet, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="passed" time="37.264140226">
-              <system-err>&gt; Enter [BeforeAll] Python+.NET - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_python_dotnet_test.go:103 @ 07/08/26 09:57:54.643&#xA;&lt; Exit [BeforeAll] Python+.NET - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_python_dotnet_test.go:103 @ 07/08/26 09:58:31.06 (36.417s)&#xA;&gt; Enter [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:31.06&#xA;&lt; Exit [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:31.907 (847ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET jsonrpc Python→.NET task-lifecycle [suite-python-dotnet, jsonrpc, python-dotnet, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="passed" time="0.558127529">
-              <system-err>&gt; Enter [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:31.907&#xA;&lt; Exit [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:32.465 (558ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET jsonrpc Python→.NET push-config [suite-python-dotnet, jsonrpc, python-dotnet, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="passed" time="0.511032644">
-              <system-err>&gt; Enter [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:32.465&#xA;&lt; Exit [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:32.976 (511ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET jsonrpc Python→.NET scenario-parity [suite-python-dotnet, jsonrpc, python-dotnet, behavior-parity]" classname="A2A Interop Suite" status="passed" time="0.836576322">
-              <system-err>&gt; Enter [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:32.976&#xA;&lt; Exit [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:33.813 (837ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET jsonrpc .NET→Python task-streaming [suite-python-dotnet, jsonrpc, dotnet-python, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="passed" time="0.924651547">
-              <system-err>&gt; Enter [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:33.813&#xA;&lt; Exit [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:34.738 (925ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET jsonrpc .NET→Python task-lifecycle [suite-python-dotnet, jsonrpc, dotnet-python, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="passed" time="0.382590577">
-              <system-err>&gt; Enter [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:34.738&#xA;&lt; Exit [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:35.12 (383ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET jsonrpc .NET→Python push-config [suite-python-dotnet, jsonrpc, dotnet-python, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="passed" time="0.365158703">
-              <system-err>&gt; Enter [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:35.121&#xA;&lt; Exit [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:35.486 (365ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET jsonrpc .NET→Python scenario-parity [suite-python-dotnet, jsonrpc, dotnet-python, behavior-parity]" classname="A2A Interop Suite" status="passed" time="0.705523481">
-              <system-err>&gt; Enter [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:35.486&#xA;&lt; Exit [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:36.191 (706ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET rest Python→.NET task-streaming [suite-python-dotnet, rest, python-dotnet, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="passed" time="0.638010126">
-              <system-err>&gt; Enter [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:36.191&#xA;&lt; Exit [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:36.829 (638ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET rest Python→.NET task-lifecycle [suite-python-dotnet, rest, python-dotnet, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="passed" time="0.520920099">
-              <system-err>&gt; Enter [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:36.83&#xA;&lt; Exit [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:37.35 (521ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET rest Python→.NET push-config [suite-python-dotnet, rest, python-dotnet, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="passed" time="0.49519638">
-              <system-err>&gt; Enter [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:37.351&#xA;&lt; Exit [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:37.846 (495ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET rest Python→.NET scenario-parity [suite-python-dotnet, rest, python-dotnet, behavior-parity]" classname="A2A Interop Suite" status="passed" time="0.87161512">
-              <system-err>&gt; Enter [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:37.846&#xA;&lt; Exit [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:38.717 (872ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET rest .NET→Python task-streaming [suite-python-dotnet, rest, dotnet-python, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="passed" time="0.368755789">
-              <system-err>&gt; Enter [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:38.718&#xA;&lt; Exit [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:39.086 (369ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET rest .NET→Python task-lifecycle [suite-python-dotnet, rest, dotnet-python, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="passed" time="0.37874551">
-              <system-err>&gt; Enter [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:39.086&#xA;&lt; Exit [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:39.465 (379ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET rest .NET→Python push-config [suite-python-dotnet, rest, dotnet-python, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="passed" time="0.340286177">
-              <system-err>&gt; Enter [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:39.465&#xA;&lt; Exit [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:39.806 (340ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET rest .NET→Python scenario-parity [suite-python-dotnet, rest, dotnet-python, behavior-parity]" classname="A2A Interop Suite" status="passed" time="0.695381625">
-              <system-err>&gt; Enter [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:39.806&#xA;&lt; Exit [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:40.501 (695ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET grpc Python→.NET task-streaming [suite-python-dotnet, grpc, python-dotnet, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="passed" time="0.692346161">
-              <system-err>&gt; Enter [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:40.502&#xA;&lt; Exit [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:41.194 (692ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET grpc Python→.NET task-lifecycle [suite-python-dotnet, grpc, python-dotnet, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="passed" time="0.581624701">
-              <system-err>&gt; Enter [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:41.194&#xA;&lt; Exit [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:41.776 (582ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET grpc Python→.NET push-config [suite-python-dotnet, grpc, python-dotnet, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="failed" time="0.567129462">
-              <failure message="Traceback (most recent call last):&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 90, in wrapper&#xA;    return await func(*args, **kwargs)&#xA;           ^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 231, in create_task_push_notification_config&#xA;    return await self._call_grpc(&#xA;           ^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/utils/telemetry.py&#34;, line 242, in async_wrapper&#xA;    result = await func(*args, **kwargs)&#xA;             ^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 325, in _call_grpc&#xA;    return await method(&#xA;           ^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/grpc/aio/_call.py&#34;, line 329, in __await__&#xA;    raise _create_rpc_error(&#xA;grpc.aio._call.AioRpcError: &lt;AioRpcError of RPC that terminated with:&#xA;&#x9;status = StatusCode.FAILED_PRECONDITION&#xA;&#x9;details = &#34;Push notifications not supported.&#34;&#xA;&#x9;debug_error_string = &#34;FAILED_PRECONDITION:Push notifications not supported.&#34;&#xA;&gt;&#xA;&#xA;The above exception was the direct cause of the following exception:&#xA;&#xA;Traceback (most recent call last):&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 662, in assert_push_config&#xA;    await create_task_push_config_grpc(client, push_config)&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 456, in create_task_push_config_grpc&#xA;    return await client.create_task_push_notification_config(config)&#xA;           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/base_client.py&#34;, line 216, in create_task_push_notification_config&#xA;    return await self._execute_with_interceptors(&#xA;           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/base_client.py&#34;, line 405, in _execute_with_interceptors&#xA;    result = await transport_call(before_args.input, before_args.context)&#xA;             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/utils/telemetry.py&#34;, line 242, in async_wrapper&#xA;    result = await func(*args, **kwargs)&#xA;             ^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 92, in wrapper&#xA;    _map_grpc_error(e)&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 81, in _map_grpc_error&#xA;    raise exception_cls(status.message, data=data) from e&#xA;a2a.utils.errors.PushNotificationNotSupportedError: Push notifications not supported.&#xA;&#xA;The above exception was the direct cause of the following exception:&#xA;&#xA;Traceback (most recent call last):&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 941, in &lt;module&gt;&#xA;    main()&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 937, in main&#xA;    asyncio.run(run_scenario(args))&#xA;  File &#34;/usr/lib/python3.12/asyncio/runners.py&#34;, line 194, in run&#xA;    return runner.run(main)&#xA;           ^^^^^^^^^^^^^^^^&#xA;  File &#34;/usr/lib/python3.12/asyncio/runners.py&#34;, line 118, in run&#xA;    return self._loop.run_until_complete(task)&#xA;           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/usr/lib/python3.12/asyncio/base_events.py&#34;, line 687, in run_until_complete&#xA;    return future.result()&#xA;           ^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 905, in run_scenario&#xA;    await assert_push_config(&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 696, in assert_push_config&#xA;    raise AssertionError(&#xA;AssertionError: expected push error code -32003, got &#39;Push notifications not supported.&#39;&#xA;&#xA;Unexpected error:&#xA;    &lt;*fmt.wrapError | 0xc0002a8200&gt;: &#xA;    python probe failed: exit status 1&#xA;    Traceback (most recent call last):&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 90, in wrapper&#xA;        return await func(*args, **kwargs)&#xA;               ^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 231, in create_task_push_notification_config&#xA;        return await self._call_grpc(&#xA;               ^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/utils/telemetry.py&#34;, line 242, in async_wrapper&#xA;        result = await func(*args, **kwargs)&#xA;                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 325, in _call_grpc&#xA;        return await method(&#xA;               ^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/grpc/aio/_call.py&#34;, line 329, in __await__&#xA;        raise _create_rpc_error(&#xA;    grpc.aio._call.AioRpcError: &lt;AioRpcError of RPC that terminated with:&#xA;    &#x9;status = StatusCode.FAILED_PRECONDITION&#xA;    &#x9;details = &#34;Push notifications not supported.&#34;&#xA;    &#x9;debug_error_string = &#34;FAILED_PRECONDITION:Push notifications not supported.&#34;&#xA;    &gt;&#xA;    &#xA;    The above exception was the direct cause of the following exception:&#xA;    &#xA;    Traceback (most recent call last):&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 662, in assert_push_config&#xA;        await create_task_push_config_grpc(client, push_config)&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 456, in create_task_push_config_grpc&#xA;        return await client.create_task_push_notification_config(config)&#xA;               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/base_client.py&#34;, line 216, in create_task_push_notification_config&#xA;        return await self._execute_with_interceptors(&#xA;               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/base_client.py&#34;, line 405, in _execute_with_interceptors&#xA;        result = await transport_call(before_args.input, before_args.context)&#xA;                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/utils/telemetry.py&#34;, line 242, in async_wrapper&#xA;        result = await func(*args, **kwargs)&#xA;                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 92, in wrapper&#xA;        _map_grpc_error(e)&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 81, in _map_grpc_error&#xA;        raise exception_cls(status.message, data=data) from e&#xA;    a2a.utils.errors.PushNotificationNotSupportedError: Push notifications not supported.&#xA;    &#xA;    The above exception was the direct cause of the following exception:&#xA;    &#xA;    Traceback (most recent call last):&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 941, in &lt;module&gt;&#xA;        main()&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 937, in main&#xA;        asyncio.run(run_scenario(args))&#xA;      File &#34;/usr/lib/python3.12/asyncio/runners.py&#34;, line 194, in run&#xA;        return runner.run(main)&#xA;               ^^^^^^^^^^^^^^^^&#xA;      File &#34;/usr/lib/python3.12/asyncio/runners.py&#34;, line 118, in run&#xA;        return self._loop.run_until_complete(task)&#xA;               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/usr/lib/python3.12/asyncio/base_events.py&#34;, line 687, in run_until_complete&#xA;        return future.result()&#xA;               ^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 905, in run_scenario&#xA;        await assert_push_config(&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 696, in assert_push_config&#xA;        raise AssertionError(&#xA;    AssertionError: expected push error code -32003, got &#39;Push notifications not supported.&#39;&#xA;    &#xA;    {&#xA;        msg: &#34;python probe failed: exit status 1\nTraceback (most recent call last):\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py\&#34;, line 90, in wrapper\n    return await func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py\&#34;, line 231, in create_task_push_notification_config\n    return await self._call_grpc(\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/utils/telemetry.py\&#34;, line 242, in async_wrapper\n    result = await func(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py\&#34;, line 325, in _call_grpc\n    return await method(\n           ^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/grpc/aio/_call.py\&#34;, line 329, in __await__\n    raise _create_rpc_error(\ngrpc.aio._call.AioRpcError: &lt;AioRpcError of RPC that terminated with:\n\tstatus = StatusCode.FAILED_PRECONDITION\n\tdetails = \&#34;Push notifications not supported.\&#34;\n\tdebug_error_string = \&#34;FAILED_PRECONDITION:Push notifications not supported.\&#34;\n&gt;\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py\&#34;, line 662, in assert_push_config\n    await create_task_push_config_grpc(client, push_config)\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py\&#34;, line 456, in create_task_push_config_grpc\n    return await client.create_task_push_notification_config(config)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/base_client.py\&#34;, line 216, in create_task_push_notification_config\n    return await self._execute_with_interceptors(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/base_client.py\&#34;, line 405, in _execute_with_interceptors\n    result = await transport_call(before_args.input, before_args.context)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/utils/telemetry.py\&#34;, line 242, in async_wrapper\n    result = await func(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py\&#34;, line 92, in wrapper\n    _map_grpc_error(e)\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py\&#34;, line 81, in _map_grpc_error\n    raise exception_cls(status.message, data=data) from e\na2a.utils.errors.PushNotificationNotSupportedError: Push notifications not supported.\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py\&#34;, line 941, in &lt;module&gt;\n    main()\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py\&#34;, line 937, in main\n    asyncio.run(run_scenario(args))\n  File \&#34;/usr/lib/python3.12/asyncio/runners.py\&#34;, line 194, in run\n    return runner.run(main)\n   ...&#xA;&#xA;Gomega truncated this representation as it exceeds &#39;format.MaxLength&#39;.&#xA;Consider having the object provide a custom &#39;GomegaStringer&#39; representation&#xA;or adjust the parameters in Gomega&#39;s &#39;format&#39; package.&#xA;&#xA;Learn more here: https://onsi.github.io/gomega/#adjusting-output&#xA;&#xA;occurred" type="failed">[FAILED] Traceback (most recent call last):&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 90, in wrapper&#xA;    return await func(*args, **kwargs)&#xA;           ^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 231, in create_task_push_notification_config&#xA;    return await self._call_grpc(&#xA;           ^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/utils/telemetry.py&#34;, line 242, in async_wrapper&#xA;    result = await func(*args, **kwargs)&#xA;             ^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 325, in _call_grpc&#xA;    return await method(&#xA;           ^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/grpc/aio/_call.py&#34;, line 329, in __await__&#xA;    raise _create_rpc_error(&#xA;grpc.aio._call.AioRpcError: &lt;AioRpcError of RPC that terminated with:&#xA;&#x9;status = StatusCode.FAILED_PRECONDITION&#xA;&#x9;details = &#34;Push notifications not supported.&#34;&#xA;&#x9;debug_error_string = &#34;FAILED_PRECONDITION:Push notifications not supported.&#34;&#xA;&gt;&#xA;&#xA;The above exception was the direct cause of the following exception:&#xA;&#xA;Traceback (most recent call last):&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 662, in assert_push_config&#xA;    await create_task_push_config_grpc(client, push_config)&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 456, in create_task_push_config_grpc&#xA;    return await client.create_task_push_notification_config(config)&#xA;           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/base_client.py&#34;, line 216, in create_task_push_notification_config&#xA;    return await self._execute_with_interceptors(&#xA;           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/base_client.py&#34;, line 405, in _execute_with_interceptors&#xA;    result = await transport_call(before_args.input, before_args.context)&#xA;             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/utils/telemetry.py&#34;, line 242, in async_wrapper&#xA;    result = await func(*args, **kwargs)&#xA;             ^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 92, in wrapper&#xA;    _map_grpc_error(e)&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 81, in _map_grpc_error&#xA;    raise exception_cls(status.message, data=data) from e&#xA;a2a.utils.errors.PushNotificationNotSupportedError: Push notifications not supported.&#xA;&#xA;The above exception was the direct cause of the following exception:&#xA;&#xA;Traceback (most recent call last):&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 941, in &lt;module&gt;&#xA;    main()&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 937, in main&#xA;    asyncio.run(run_scenario(args))&#xA;  File &#34;/usr/lib/python3.12/asyncio/runners.py&#34;, line 194, in run&#xA;    return runner.run(main)&#xA;           ^^^^^^^^^^^^^^^^&#xA;  File &#34;/usr/lib/python3.12/asyncio/runners.py&#34;, line 118, in run&#xA;    return self._loop.run_until_complete(task)&#xA;           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/usr/lib/python3.12/asyncio/base_events.py&#34;, line 687, in run_until_complete&#xA;    return future.result()&#xA;           ^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 905, in run_scenario&#xA;    await assert_push_config(&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 696, in assert_push_config&#xA;    raise AssertionError(&#xA;AssertionError: expected push error code -32003, got &#39;Push notifications not supported.&#39;&#xA;&#xA;Unexpected error:&#xA;    &lt;*fmt.wrapError | 0xc0002a8200&gt;: &#xA;    python probe failed: exit status 1&#xA;    Traceback (most recent call last):&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 90, in wrapper&#xA;        return await func(*args, **kwargs)&#xA;               ^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 231, in create_task_push_notification_config&#xA;        return await self._call_grpc(&#xA;               ^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/utils/telemetry.py&#34;, line 242, in async_wrapper&#xA;        result = await func(*args, **kwargs)&#xA;                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 325, in _call_grpc&#xA;        return await method(&#xA;               ^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/grpc/aio/_call.py&#34;, line 329, in __await__&#xA;        raise _create_rpc_error(&#xA;    grpc.aio._call.AioRpcError: &lt;AioRpcError of RPC that terminated with:&#xA;    &#x9;status = StatusCode.FAILED_PRECONDITION&#xA;    &#x9;details = &#34;Push notifications not supported.&#34;&#xA;    &#x9;debug_error_string = &#34;FAILED_PRECONDITION:Push notifications not supported.&#34;&#xA;    &gt;&#xA;    &#xA;    The above exception was the direct cause of the following exception:&#xA;    &#xA;    Traceback (most recent call last):&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 662, in assert_push_config&#xA;        await create_task_push_config_grpc(client, push_config)&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 456, in create_task_push_config_grpc&#xA;        return await client.create_task_push_notification_config(config)&#xA;               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/base_client.py&#34;, line 216, in create_task_push_notification_config&#xA;        return await self._execute_with_interceptors(&#xA;               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/base_client.py&#34;, line 405, in _execute_with_interceptors&#xA;        result = await transport_call(before_args.input, before_args.context)&#xA;                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/utils/telemetry.py&#34;, line 242, in async_wrapper&#xA;        result = await func(*args, **kwargs)&#xA;                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 92, in wrapper&#xA;        _map_grpc_error(e)&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 81, in _map_grpc_error&#xA;        raise exception_cls(status.message, data=data) from e&#xA;    a2a.utils.errors.PushNotificationNotSupportedError: Push notifications not supported.&#xA;    &#xA;    The above exception was the direct cause of the following exception:&#xA;    &#xA;    Traceback (most recent call last):&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 941, in &lt;module&gt;&#xA;        main()&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 937, in main&#xA;        asyncio.run(run_scenario(args))&#xA;      File &#34;/usr/lib/python3.12/asyncio/runners.py&#34;, line 194, in run&#xA;        return runner.run(main)&#xA;               ^^^^^^^^^^^^^^^^&#xA;      File &#34;/usr/lib/python3.12/asyncio/runners.py&#34;, line 118, in run&#xA;        return self._loop.run_until_complete(task)&#xA;               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/usr/lib/python3.12/asyncio/base_events.py&#34;, line 687, in run_until_complete&#xA;        return future.result()&#xA;               ^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 905, in run_scenario&#xA;        await assert_push_config(&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 696, in assert_push_config&#xA;        raise AssertionError(&#xA;    AssertionError: expected push error code -32003, got &#39;Push notifications not supported.&#39;&#xA;    &#xA;    {&#xA;        msg: &#34;python probe failed: exit status 1\nTraceback (most recent call last):\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py\&#34;, line 90, in wrapper\n    return await func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py\&#34;, line 231, in create_task_push_notification_config\n    return await self._call_grpc(\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/utils/telemetry.py\&#34;, line 242, in async_wrapper\n    result = await func(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py\&#34;, line 325, in _call_grpc\n    return await method(\n           ^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/grpc/aio/_call.py\&#34;, line 329, in __await__\n    raise _create_rpc_error(\ngrpc.aio._call.AioRpcError: &lt;AioRpcError of RPC that terminated with:\n\tstatus = StatusCode.FAILED_PRECONDITION\n\tdetails = \&#34;Push notifications not supported.\&#34;\n\tdebug_error_string = \&#34;FAILED_PRECONDITION:Push notifications not supported.\&#34;\n&gt;\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py\&#34;, line 662, in assert_push_config\n    await create_task_push_config_grpc(client, push_config)\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py\&#34;, line 456, in create_task_push_config_grpc\n    return await client.create_task_push_notification_config(config)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/base_client.py\&#34;, line 216, in create_task_push_notification_config\n    return await self._execute_with_interceptors(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/base_client.py\&#34;, line 405, in _execute_with_interceptors\n    result = await transport_call(before_args.input, before_args.context)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/utils/telemetry.py\&#34;, line 242, in async_wrapper\n    result = await func(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py\&#34;, line 92, in wrapper\n    _map_grpc_error(e)\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py\&#34;, line 81, in _map_grpc_error\n    raise exception_cls(status.message, data=data) from e\na2a.utils.errors.PushNotificationNotSupportedError: Push notifications not supported.\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py\&#34;, line 941, in &lt;module&gt;\n    main()\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py\&#34;, line 937, in main\n    asyncio.run(run_scenario(args))\n  File \&#34;/usr/lib/python3.12/asyncio/runners.py\&#34;, line 194, in run\n    return runner.run(main)\n   ...&#xA;&#xA;Gomega truncated this representation as it exceeds &#39;format.MaxLength&#39;.&#xA;Consider having the object provide a custom &#39;GomegaStringer&#39; representation&#xA;or adjust the parameters in Gomega&#39;s &#39;format&#39; package.&#xA;&#xA;Learn more here: https://onsi.github.io/gomega/#adjusting-output&#xA;&#xA;occurred&#xA;In [It] at: /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:266 @ 07/08/26 09:58:42.343&#xA;</failure>
-              <system-err>&gt; Enter [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:41.776&#xA;[FAILED] Traceback (most recent call last):&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 90, in wrapper&#xA;    return await func(*args, **kwargs)&#xA;           ^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 231, in create_task_push_notification_config&#xA;    return await self._call_grpc(&#xA;           ^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/utils/telemetry.py&#34;, line 242, in async_wrapper&#xA;    result = await func(*args, **kwargs)&#xA;             ^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 325, in _call_grpc&#xA;    return await method(&#xA;           ^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/grpc/aio/_call.py&#34;, line 329, in __await__&#xA;    raise _create_rpc_error(&#xA;grpc.aio._call.AioRpcError: &lt;AioRpcError of RPC that terminated with:&#xA;&#x9;status = StatusCode.FAILED_PRECONDITION&#xA;&#x9;details = &#34;Push notifications not supported.&#34;&#xA;&#x9;debug_error_string = &#34;FAILED_PRECONDITION:Push notifications not supported.&#34;&#xA;&gt;&#xA;&#xA;The above exception was the direct cause of the following exception:&#xA;&#xA;Traceback (most recent call last):&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 662, in assert_push_config&#xA;    await create_task_push_config_grpc(client, push_config)&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 456, in create_task_push_config_grpc&#xA;    return await client.create_task_push_notification_config(config)&#xA;           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/base_client.py&#34;, line 216, in create_task_push_notification_config&#xA;    return await self._execute_with_interceptors(&#xA;           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/base_client.py&#34;, line 405, in _execute_with_interceptors&#xA;    result = await transport_call(before_args.input, before_args.context)&#xA;             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/utils/telemetry.py&#34;, line 242, in async_wrapper&#xA;    result = await func(*args, **kwargs)&#xA;             ^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 92, in wrapper&#xA;    _map_grpc_error(e)&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 81, in _map_grpc_error&#xA;    raise exception_cls(status.message, data=data) from e&#xA;a2a.utils.errors.PushNotificationNotSupportedError: Push notifications not supported.&#xA;&#xA;The above exception was the direct cause of the following exception:&#xA;&#xA;Traceback (most recent call last):&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 941, in &lt;module&gt;&#xA;    main()&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 937, in main&#xA;    asyncio.run(run_scenario(args))&#xA;  File &#34;/usr/lib/python3.12/asyncio/runners.py&#34;, line 194, in run&#xA;    return runner.run(main)&#xA;           ^^^^^^^^^^^^^^^^&#xA;  File &#34;/usr/lib/python3.12/asyncio/runners.py&#34;, line 118, in run&#xA;    return self._loop.run_until_complete(task)&#xA;           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;  File &#34;/usr/lib/python3.12/asyncio/base_events.py&#34;, line 687, in run_until_complete&#xA;    return future.result()&#xA;           ^^^^^^^^^^^^^^^&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 905, in run_scenario&#xA;    await assert_push_config(&#xA;  File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 696, in assert_push_config&#xA;    raise AssertionError(&#xA;AssertionError: expected push error code -32003, got &#39;Push notifications not supported.&#39;&#xA;&#xA;Unexpected error:&#xA;    &lt;*fmt.wrapError | 0xc0002a8200&gt;: &#xA;    python probe failed: exit status 1&#xA;    Traceback (most recent call last):&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 90, in wrapper&#xA;        return await func(*args, **kwargs)&#xA;               ^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 231, in create_task_push_notification_config&#xA;        return await self._call_grpc(&#xA;               ^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/utils/telemetry.py&#34;, line 242, in async_wrapper&#xA;        result = await func(*args, **kwargs)&#xA;                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 325, in _call_grpc&#xA;        return await method(&#xA;               ^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/grpc/aio/_call.py&#34;, line 329, in __await__&#xA;        raise _create_rpc_error(&#xA;    grpc.aio._call.AioRpcError: &lt;AioRpcError of RPC that terminated with:&#xA;    &#x9;status = StatusCode.FAILED_PRECONDITION&#xA;    &#x9;details = &#34;Push notifications not supported.&#34;&#xA;    &#x9;debug_error_string = &#34;FAILED_PRECONDITION:Push notifications not supported.&#34;&#xA;    &gt;&#xA;    &#xA;    The above exception was the direct cause of the following exception:&#xA;    &#xA;    Traceback (most recent call last):&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 662, in assert_push_config&#xA;        await create_task_push_config_grpc(client, push_config)&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 456, in create_task_push_config_grpc&#xA;        return await client.create_task_push_notification_config(config)&#xA;               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/base_client.py&#34;, line 216, in create_task_push_notification_config&#xA;        return await self._execute_with_interceptors(&#xA;               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/base_client.py&#34;, line 405, in _execute_with_interceptors&#xA;        result = await transport_call(before_args.input, before_args.context)&#xA;                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/utils/telemetry.py&#34;, line 242, in async_wrapper&#xA;        result = await func(*args, **kwargs)&#xA;                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 92, in wrapper&#xA;        _map_grpc_error(e)&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py&#34;, line 81, in _map_grpc_error&#xA;        raise exception_cls(status.message, data=data) from e&#xA;    a2a.utils.errors.PushNotificationNotSupportedError: Push notifications not supported.&#xA;    &#xA;    The above exception was the direct cause of the following exception:&#xA;    &#xA;    Traceback (most recent call last):&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 941, in &lt;module&gt;&#xA;        main()&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 937, in main&#xA;        asyncio.run(run_scenario(args))&#xA;      File &#34;/usr/lib/python3.12/asyncio/runners.py&#34;, line 194, in run&#xA;        return runner.run(main)&#xA;               ^^^^^^^^^^^^^^^^&#xA;      File &#34;/usr/lib/python3.12/asyncio/runners.py&#34;, line 118, in run&#xA;        return self._loop.run_until_complete(task)&#xA;               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#xA;      File &#34;/usr/lib/python3.12/asyncio/base_events.py&#34;, line 687, in run_until_complete&#xA;        return future.result()&#xA;               ^^^^^^^^^^^^^^^&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 905, in run_scenario&#xA;        await assert_push_config(&#xA;      File &#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py&#34;, line 696, in assert_push_config&#xA;        raise AssertionError(&#xA;    AssertionError: expected push error code -32003, got &#39;Push notifications not supported.&#39;&#xA;    &#xA;    {&#xA;        msg: &#34;python probe failed: exit status 1\nTraceback (most recent call last):\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py\&#34;, line 90, in wrapper\n    return await func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py\&#34;, line 231, in create_task_push_notification_config\n    return await self._call_grpc(\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/utils/telemetry.py\&#34;, line 242, in async_wrapper\n    result = await func(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py\&#34;, line 325, in _call_grpc\n    return await method(\n           ^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/grpc/aio/_call.py\&#34;, line 329, in __await__\n    raise _create_rpc_error(\ngrpc.aio._call.AioRpcError: &lt;AioRpcError of RPC that terminated with:\n\tstatus = StatusCode.FAILED_PRECONDITION\n\tdetails = \&#34;Push notifications not supported.\&#34;\n\tdebug_error_string = \&#34;FAILED_PRECONDITION:Push notifications not supported.\&#34;\n&gt;\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py\&#34;, line 662, in assert_push_config\n    await create_task_push_config_grpc(client, push_config)\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py\&#34;, line 456, in create_task_push_config_grpc\n    return await client.create_task_push_notification_config(config)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/base_client.py\&#34;, line 216, in create_task_push_notification_config\n    return await self._execute_with_interceptors(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/base_client.py\&#34;, line 405, in _execute_with_interceptors\n    result = await transport_call(before_args.input, before_args.context)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/utils/telemetry.py\&#34;, line 242, in async_wrapper\n    result = await func(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py\&#34;, line 92, in wrapper\n    _map_grpc_error(e)\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/.venv/lib/python3.12/site-packages/a2a/client/transports/grpc.py\&#34;, line 81, in _map_grpc_error\n    raise exception_cls(status.message, data=data) from e\na2a.utils.errors.PushNotificationNotSupportedError: Push notifications not supported.\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py\&#34;, line 941, in &lt;module&gt;\n    main()\n  File \&#34;/home/runner/work/csit/csit/integrations/agntcy-a2a/fixtures/python/interop_python_probe.py\&#34;, line 937, in main\n    asyncio.run(run_scenario(args))\n  File \&#34;/usr/lib/python3.12/asyncio/runners.py\&#34;, line 194, in run\n    return runner.run(main)\n   ...&#xA;&#xA;Gomega truncated this representation as it exceeds &#39;format.MaxLength&#39;.&#xA;Consider having the object provide a custom &#39;GomegaStringer&#39; representation&#xA;or adjust the parameters in Gomega&#39;s &#39;format&#39; package.&#xA;&#xA;Learn more here: https://onsi.github.io/gomega/#adjusting-output&#xA;&#xA;occurred&#xA;In [It] at: /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:266 @ 07/08/26 09:58:42.343&#xA;&lt; Exit [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:42.343 (567ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET grpc Python→.NET scenario-parity [suite-python-dotnet, grpc, python-dotnet, behavior-parity]" classname="A2A Interop Suite" status="passed" time="0.869903627">
-              <system-err>&gt; Enter [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:42.343&#xA;&lt; Exit [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:43.213 (870ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET grpc .NET→Python task-streaming [suite-python-dotnet, grpc, dotnet-python, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="passed" time="0.384909048">
-              <system-err>&gt; Enter [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:43.213&#xA;&lt; Exit [It] task-streaming - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:43.598 (385ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET grpc .NET→Python task-lifecycle [suite-python-dotnet, grpc, dotnet-python, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="passed" time="0.430467716">
-              <system-err>&gt; Enter [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:43.598&#xA;&lt; Exit [It] task-lifecycle - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:44.029 (430ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET grpc .NET→Python push-config [suite-python-dotnet, grpc, dotnet-python, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="passed" time="0.372310711">
-              <system-err>&gt; Enter [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:44.029&#xA;&lt; Exit [It] push-config - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:44.401 (372ms)&#xA;</system-err>
-          </testcase>
-          <testcase name="[It] Python+.NET grpc .NET→Python scenario-parity [suite-python-dotnet, grpc, dotnet-python, behavior-parity]" classname="A2A Interop Suite" status="passed" time="15.758620219">
-              <system-err>&gt; Enter [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:44.401&#xA;&lt; Exit [It] scenario-parity - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_behaviors_test.go:122 @ 07/08/26 09:58:45.114 (712ms)&#xA;&gt; Enter [AfterAll] Python+.NET - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_python_dotnet_test.go:116 @ 07/08/26 09:58:45.114&#xA;&lt; Exit [AfterAll] Python+.NET - /home/runner/work/csit/csit/integrations/agntcy-a2a/tests/interop_python_dotnet_test.go:116 @ 07/08/26 09:59:00.16 (15.046s)&#xA;</system-err>
-          </testcase>
           <testcase name="[It] Go+.NET jsonrpc Go→.NET task-streaming [suite-go-dotnet, jsonrpc, go-dotnet, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
               <skipped message="skipped"></skipped>
           </testcase>
@@ -491,6 +274,42 @@
               <skipped message="skipped"></skipped>
           </testcase>
           <testcase name="[It] Go+.NET grpc .NET→Go scenario-parity [suite-go-dotnet, grpc, dotnet-go, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Python jsonrpc Python→Python task-streaming [suite-self-python, jsonrpc, python-python, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Python jsonrpc Python→Python task-lifecycle [suite-self-python, jsonrpc, python-python, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Python jsonrpc Python→Python push-config [suite-self-python, jsonrpc, python-python, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Python jsonrpc Python→Python scenario-parity [suite-self-python, jsonrpc, python-python, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Python rest Python→Python task-streaming [suite-self-python, rest, python-python, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Python rest Python→Python task-lifecycle [suite-self-python, rest, python-python, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Python rest Python→Python push-config [suite-self-python, rest, python-python, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Python rest Python→Python scenario-parity [suite-self-python, rest, python-python, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Python grpc Python→Python task-streaming [suite-self-python, grpc, python-python, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Python grpc Python→Python task-lifecycle [suite-self-python, grpc, python-python, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Python grpc Python→Python push-config [suite-self-python, grpc, python-python, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Python grpc Python→Python scenario-parity [suite-self-python, grpc, python-python, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
               <skipped message="skipped"></skipped>
           </testcase>
           <testcase name="[It] Go jsonrpc Go→Go task-streaming [suite-self-go, jsonrpc, go-go, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
@@ -599,6 +418,186 @@
               <skipped message="skipped"></skipped>
           </testcase>
           <testcase name="[It] Python+Go grpc Python→Go scenario-parity [suite-python-go, grpc, python-go, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go jsonrpc Go→Rust task-streaming [suite-rust-go, jsonrpc, go-rust, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go jsonrpc Go→Rust task-lifecycle [suite-rust-go, jsonrpc, go-rust, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go jsonrpc Go→Rust push-config [suite-rust-go, jsonrpc, go-rust, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go jsonrpc Go→Rust scenario-parity [suite-rust-go, jsonrpc, go-rust, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go jsonrpc Rust→Go task-streaming [suite-rust-go, jsonrpc, rust-go, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go jsonrpc Rust→Go task-lifecycle [suite-rust-go, jsonrpc, rust-go, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go jsonrpc Rust→Go push-config [suite-rust-go, jsonrpc, rust-go, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go jsonrpc Rust→Go scenario-parity [suite-rust-go, jsonrpc, rust-go, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go rest Go→Rust task-streaming [suite-rust-go, rest, go-rust, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go rest Go→Rust task-lifecycle [suite-rust-go, rest, go-rust, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go rest Go→Rust push-config [suite-rust-go, rest, go-rust, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go rest Go→Rust scenario-parity [suite-rust-go, rest, go-rust, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go rest Rust→Go task-streaming [suite-rust-go, rest, rust-go, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go rest Rust→Go task-lifecycle [suite-rust-go, rest, rust-go, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go rest Rust→Go push-config [suite-rust-go, rest, rust-go, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go rest Rust→Go scenario-parity [suite-rust-go, rest, rust-go, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go grpc Go→Rust task-streaming [suite-rust-go, grpc, go-rust, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go grpc Go→Rust task-lifecycle [suite-rust-go, grpc, go-rust, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go grpc Go→Rust push-config [suite-rust-go, grpc, go-rust, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go grpc Go→Rust scenario-parity [suite-rust-go, grpc, go-rust, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go grpc Rust→Go task-streaming [suite-rust-go, grpc, rust-go, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go grpc Rust→Go task-lifecycle [suite-rust-go, grpc, rust-go, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go grpc Rust→Go push-config [suite-rust-go, grpc, rust-go, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Go grpc Rust→Go scenario-parity [suite-rust-go, grpc, rust-go, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python jsonrpc Rust→Python task-streaming [suite-rust-python, jsonrpc, rust-python, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python jsonrpc Rust→Python task-lifecycle [suite-rust-python, jsonrpc, rust-python, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python jsonrpc Rust→Python push-config [suite-rust-python, jsonrpc, rust-python, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python jsonrpc Rust→Python scenario-parity [suite-rust-python, jsonrpc, rust-python, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python jsonrpc Python→Rust task-streaming [suite-rust-python, jsonrpc, python-rust, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python jsonrpc Python→Rust task-lifecycle [suite-rust-python, jsonrpc, python-rust, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python jsonrpc Python→Rust push-config [suite-rust-python, jsonrpc, python-rust, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python jsonrpc Python→Rust scenario-parity [suite-rust-python, jsonrpc, python-rust, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python rest Rust→Python task-streaming [suite-rust-python, rest, rust-python, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python rest Rust→Python task-lifecycle [suite-rust-python, rest, rust-python, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python rest Rust→Python push-config [suite-rust-python, rest, rust-python, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python rest Rust→Python scenario-parity [suite-rust-python, rest, rust-python, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python rest Python→Rust task-streaming [suite-rust-python, rest, python-rust, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python rest Python→Rust task-lifecycle [suite-rust-python, rest, python-rust, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python rest Python→Rust push-config [suite-rust-python, rest, python-rust, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python rest Python→Rust scenario-parity [suite-rust-python, rest, python-rust, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python grpc Rust→Python task-streaming [suite-rust-python, grpc, rust-python, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python grpc Rust→Python task-lifecycle [suite-rust-python, grpc, rust-python, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python grpc Rust→Python push-config [suite-rust-python, grpc, rust-python, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python grpc Rust→Python scenario-parity [suite-rust-python, grpc, rust-python, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python grpc Python→Rust task-streaming [suite-rust-python, grpc, python-rust, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python grpc Python→Rust task-lifecycle [suite-rust-python, grpc, python-rust, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python grpc Python→Rust push-config [suite-rust-python, grpc, python-rust, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust+Python grpc Python→Rust scenario-parity [suite-rust-python, grpc, python-rust, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust jsonrpc Rust→Rust task-streaming [suite-self-rust, jsonrpc, rust-rust, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust jsonrpc Rust→Rust task-lifecycle [suite-self-rust, jsonrpc, rust-rust, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust jsonrpc Rust→Rust push-config [suite-self-rust, jsonrpc, rust-rust, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust jsonrpc Rust→Rust scenario-parity [suite-self-rust, jsonrpc, rust-rust, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust rest Rust→Rust task-streaming [suite-self-rust, rest, rust-rust, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust rest Rust→Rust task-lifecycle [suite-self-rust, rest, rust-rust, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust rest Rust→Rust push-config [suite-self-rust, rest, rust-rust, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust rest Rust→Rust scenario-parity [suite-self-rust, rest, rust-rust, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust grpc Rust→Rust task-streaming [suite-self-rust, grpc, rust-rust, behavior-core, behavior-task-streaming]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust grpc Rust→Rust task-lifecycle [suite-self-rust, grpc, rust-rust, behavior-core, behavior-lifecycle]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust grpc Rust→Rust push-config [suite-self-rust, grpc, rust-rust, behavior-core, behavior-push-config]" classname="A2A Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] Rust grpc Rust→Rust scenario-parity [suite-self-rust, grpc, rust-rust, behavior-parity]" classname="A2A Interop Suite" status="skipped" time="0">
               <skipped message="skipped"></skipped>
           </testcase>
       </testsuite>
