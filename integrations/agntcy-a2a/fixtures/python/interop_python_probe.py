@@ -30,6 +30,7 @@ from a2a.utils.constants import (
     TransportProtocol,
     VERSION_HEADER,
 )
+from a2a.utils.errors import PushNotificationNotSupportedError
 
 
 REQUEST_TEXT = 'ping'
@@ -689,7 +690,15 @@ async def assert_push_config(
                         accepts_grpc_unsupported = (
                             uses_grpc
                             and expected_push_error_code == -32003
-                            and 'UNIMPLEMENTED' in normalized_error_text
+                            and (
+                                # A spec-compliant SDK maps the server's ErrorInfo
+                                # (reason=PUSH_NOTIFICATION_NOT_SUPPORTED) to this typed
+                                # exception, whose message need not mention UNIMPLEMENTED.
+                                # Bare servers may instead return an UNIMPLEMENTED gRPC
+                                # status with no ErrorInfo, so accept that text too.
+                                isinstance(exc, PushNotificationNotSupportedError)
+                                or 'UNIMPLEMENTED' in normalized_error_text
+                            )
                         )
                         if accepts_rest_unsupported or accepts_grpc_unsupported:
                             return
