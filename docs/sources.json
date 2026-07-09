@@ -5,11 +5,11 @@
       "name": "A2A interoperability",
       "workflow_file": "test-a2a.yaml",
       "report_path": "a2a/",
-      "last_run_id": "29018943874",
+      "last_run_id": "29024937702",
       "last_run_conclusion": "failure",
-      "last_run_updated_at": "2026-07-09T13:04:45Z",
-      "published_report_run_id": "29018943874",
-      "published_report_updated_at": "2026-07-09T13:04:45Z"
+      "last_run_updated_at": "2026-07-09T14:23:24Z",
+      "published_report_run_id": "29024937702",
+      "published_report_updated_at": "2026-07-09T14:23:24Z"
     },
     {
       "id": "test-a2a-slimrpc",
