@@ -1,0 +1,559 @@
+<?xml version="1.0" encoding="UTF-8"?>
+  <testsuites tests="177" disabled="165" errors="0" failures="0" time="91.941007346">
+      <testsuite name="A2A SLIMRPC Interop Suite" package="/home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests" tests="177" disabled="0" skipped="165" errors="0" failures="0" time="91.941007346" timestamp="2026-07-10T14:16:03">
+          <properties>
+              <property name="SuiteSucceeded" value="true"></property>
+              <property name="SuiteHasProgrammaticFocus" value="false"></property>
+              <property name="SpecialSuiteFailureReason" value=""></property>
+              <property name="SuiteLabels" value="[]"></property>
+              <property name="SuiteSemVerConstraints" value="[]"></property>
+              <property name="SuiteComponentSemVerConstraints" value="[]"></property>
+              <property name="RandomSeed" value="1783692963"></property>
+              <property name="RandomizeAllSpecs" value="false"></property>
+              <property name="LabelFilter" value="suite-slim-a2a &amp;&amp; pair-python-python"></property>
+              <property name="SemVerFilter" value=""></property>
+              <property name="FocusStrings" value=""></property>
+              <property name="SkipStrings" value=""></property>
+              <property name="FocusFiles" value=""></property>
+              <property name="SkipFiles" value=""></property>
+              <property name="FailOnPending" value="false"></property>
+              <property name="FailOnEmpty" value="false"></property>
+              <property name="FailFast" value="false"></property>
+              <property name="FlakeAttempts" value="0"></property>
+              <property name="DryRun" value="false"></property>
+              <property name="ParallelTotal" value="1"></property>
+              <property name="OutputInterceptorMode" value=""></property>
+          </properties>
+          <testcase name="[BeforeSuite]" classname="A2A SLIMRPC Interop Suite" status="passed" time="79.203260659">
+              <system-err>&gt; Enter [BeforeSuite] TOP-LEVEL - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:23 @ 07/10/26 14:16:03.517&#xA;&lt; Exit [BeforeSuite] TOP-LEVEL - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:23 @ 07/10/26 14:17:22.72 (1m19.203s)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go calls server go and echoes the ascii payload [suite-slim-a2a, slimrpc, behavior-echo, go-go, pair-go-go, payload-ascii]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go calls server go and echoes the unicode payload [suite-slim-a2a, slimrpc, behavior-echo, go-go, pair-go-go, payload-unicode]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go calls server go and echoes the symbols payload [suite-slim-a2a, slimrpc, behavior-echo, go-go, pair-go-go, payload-symbols]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go calls server go and echoes the long payload [suite-slim-a2a, slimrpc, behavior-echo, go-go, pair-go-go, payload-long]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the message-only response from server go [suite-slim-a2a, slimrpc, behavior-message-only, go-go, pair-go-go, scenario-message-only]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the task-failure response from server go [suite-slim-a2a, slimrpc, behavior-task-failure, go-go, pair-go-go, scenario-task-failure]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the input-required response from server go [suite-slim-a2a, slimrpc, behavior-input-required, go-go, pair-go-go, scenario-input-required]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the streaming response from server go [suite-slim-a2a, slimrpc, behavior-streaming, go-go, pair-go-go, scenario-streaming]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the task-cancel response from server go [suite-slim-a2a, slimrpc, behavior-task-cancel, go-go, pair-go-go, scenario-task-cancel]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the multi-turn response from server go [suite-slim-a2a, slimrpc, behavior-multi-turn, go-go, pair-go-go, scenario-multi-turn]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes a completed task with an echoed artifact from server go [suite-slim-a2a, slimrpc, behavior-lifecycle, go-go, pair-go-go]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python calls server go and echoes the ascii payload [suite-slim-a2a, slimrpc, behavior-echo, python-go, pair-python-go, payload-ascii]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python calls server go and echoes the unicode payload [suite-slim-a2a, slimrpc, behavior-echo, python-go, pair-python-go, payload-unicode]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python calls server go and echoes the symbols payload [suite-slim-a2a, slimrpc, behavior-echo, python-go, pair-python-go, payload-symbols]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python calls server go and echoes the long payload [suite-slim-a2a, slimrpc, behavior-echo, python-go, pair-python-go, payload-long]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the message-only response from server go [suite-slim-a2a, slimrpc, behavior-message-only, python-go, pair-python-go, scenario-message-only]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the task-failure response from server go [suite-slim-a2a, slimrpc, behavior-task-failure, python-go, pair-python-go, scenario-task-failure]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the input-required response from server go [suite-slim-a2a, slimrpc, behavior-input-required, python-go, pair-python-go, scenario-input-required]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the streaming response from server go [suite-slim-a2a, slimrpc, behavior-streaming, python-go, pair-python-go, scenario-streaming]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the task-cancel response from server go [suite-slim-a2a, slimrpc, behavior-task-cancel, python-go, pair-python-go, scenario-task-cancel]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the multi-turn response from server go [suite-slim-a2a, slimrpc, behavior-multi-turn, python-go, pair-python-go, scenario-multi-turn]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes a completed task with an echoed artifact from server go [suite-slim-a2a, slimrpc, behavior-lifecycle, python-go, pair-python-go]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet calls server go and echoes the ascii payload [suite-slim-a2a, slimrpc, behavior-echo, dotnet-go, pair-dotnet-go, payload-ascii]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet calls server go and echoes the unicode payload [suite-slim-a2a, slimrpc, behavior-echo, dotnet-go, pair-dotnet-go, payload-unicode]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet calls server go and echoes the symbols payload [suite-slim-a2a, slimrpc, behavior-echo, dotnet-go, pair-dotnet-go, payload-symbols]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet calls server go and echoes the long payload [suite-slim-a2a, slimrpc, behavior-echo, dotnet-go, pair-dotnet-go, payload-long]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the message-only response from server go [suite-slim-a2a, slimrpc, behavior-message-only, dotnet-go, pair-dotnet-go, scenario-message-only]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the task-failure response from server go [suite-slim-a2a, slimrpc, behavior-task-failure, dotnet-go, pair-dotnet-go, scenario-task-failure]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the input-required response from server go [suite-slim-a2a, slimrpc, behavior-input-required, dotnet-go, pair-dotnet-go, scenario-input-required]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the streaming response from server go [suite-slim-a2a, slimrpc, behavior-streaming, dotnet-go, pair-dotnet-go, scenario-streaming]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the task-cancel response from server go [suite-slim-a2a, slimrpc, behavior-task-cancel, dotnet-go, pair-dotnet-go, scenario-task-cancel]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the multi-turn response from server go [suite-slim-a2a, slimrpc, behavior-multi-turn, dotnet-go, pair-dotnet-go, scenario-multi-turn]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes a completed task with an echoed artifact from server go [suite-slim-a2a, slimrpc, behavior-lifecycle, dotnet-go, pair-dotnet-go]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java calls server go and echoes the ascii payload [suite-slim-a2a, slimrpc, behavior-echo, java-go, pair-java-go, payload-ascii]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java calls server go and echoes the unicode payload [suite-slim-a2a, slimrpc, behavior-echo, java-go, pair-java-go, payload-unicode]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java calls server go and echoes the symbols payload [suite-slim-a2a, slimrpc, behavior-echo, java-go, pair-java-go, payload-symbols]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java calls server go and echoes the long payload [suite-slim-a2a, slimrpc, behavior-echo, java-go, pair-java-go, payload-long]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the message-only response from server go [suite-slim-a2a, slimrpc, behavior-message-only, java-go, pair-java-go, scenario-message-only]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the task-failure response from server go [suite-slim-a2a, slimrpc, behavior-task-failure, java-go, pair-java-go, scenario-task-failure]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the input-required response from server go [suite-slim-a2a, slimrpc, behavior-input-required, java-go, pair-java-go, scenario-input-required]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the streaming response from server go [suite-slim-a2a, slimrpc, behavior-streaming, java-go, pair-java-go, scenario-streaming]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the task-cancel response from server go [suite-slim-a2a, slimrpc, behavior-task-cancel, java-go, pair-java-go, scenario-task-cancel]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the multi-turn response from server go [suite-slim-a2a, slimrpc, behavior-multi-turn, java-go, pair-java-go, scenario-multi-turn]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes a completed task with an echoed artifact from server go [suite-slim-a2a, slimrpc, behavior-lifecycle, java-go, pair-java-go]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go calls server python and echoes the ascii payload [suite-slim-a2a, slimrpc, behavior-echo, go-python, pair-go-python, payload-ascii]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go calls server python and echoes the unicode payload [suite-slim-a2a, slimrpc, behavior-echo, go-python, pair-go-python, payload-unicode]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go calls server python and echoes the symbols payload [suite-slim-a2a, slimrpc, behavior-echo, go-python, pair-go-python, payload-symbols]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go calls server python and echoes the long payload [suite-slim-a2a, slimrpc, behavior-echo, go-python, pair-go-python, payload-long]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the message-only response from server python [suite-slim-a2a, slimrpc, behavior-message-only, go-python, pair-go-python, scenario-message-only]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the task-failure response from server python [suite-slim-a2a, slimrpc, behavior-task-failure, go-python, pair-go-python, scenario-task-failure]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the input-required response from server python [suite-slim-a2a, slimrpc, behavior-input-required, go-python, pair-go-python, scenario-input-required]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the streaming response from server python [suite-slim-a2a, slimrpc, behavior-streaming, go-python, pair-go-python, scenario-streaming]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the task-cancel response from server python [suite-slim-a2a, slimrpc, behavior-task-cancel, go-python, pair-go-python, scenario-task-cancel]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the multi-turn response from server python [suite-slim-a2a, slimrpc, behavior-multi-turn, go-python, pair-go-python, scenario-multi-turn]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes a completed task with an echoed artifact from server python [suite-slim-a2a, slimrpc, behavior-lifecycle, go-python, pair-go-python]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python calls server python and echoes the ascii payload [suite-slim-a2a, slimrpc, behavior-echo, python-python, pair-python-python, payload-ascii]" classname="A2A SLIMRPC Interop Suite" status="passed" time="1.276366974">
+              <system-err>&gt; Enter [BeforeEach] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:82 @ 07/10/26 14:17:22.721&#xA;&lt; Exit [BeforeEach] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:82 @ 07/10/26 14:17:22.721 (0s)&#xA;&gt; Enter [It] SLIMRPC client python calls server python and echoes the ascii payload - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:101 @ 07/10/26 14:17:22.721&#xA;&lt; Exit [It] SLIMRPC client python calls server python and echoes the ascii payload - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:101 @ 07/10/26 14:17:23.992 (1.271s)&#xA;&gt; Enter [DeferCleanup (Each)] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:183 @ 07/10/26 14:17:23.992&#xA;&lt; Exit [DeferCleanup (Each)] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:183 @ 07/10/26 14:17:23.997 (5ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python calls server python and echoes the unicode payload [suite-slim-a2a, slimrpc, behavior-echo, python-python, pair-python-python, payload-unicode]" classname="A2A SLIMRPC Interop Suite" status="passed" time="1.2750207150000001">
+              <system-err>&gt; Enter [BeforeEach] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:82 @ 07/10/26 14:17:23.997&#xA;&lt; Exit [BeforeEach] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:82 @ 07/10/26 14:17:23.998 (0s)&#xA;&gt; Enter [It] SLIMRPC client python calls server python and echoes the unicode payload - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:101 @ 07/10/26 14:17:23.998&#xA;&lt; Exit [It] SLIMRPC client python calls server python and echoes the unicode payload - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:101 @ 07/10/26 14:17:25.267 (1.269s)&#xA;&gt; Enter [DeferCleanup (Each)] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:183 @ 07/10/26 14:17:25.267&#xA;&lt; Exit [DeferCleanup (Each)] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:183 @ 07/10/26 14:17:25.272 (5ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python calls server python and echoes the symbols payload [suite-slim-a2a, slimrpc, behavior-echo, python-python, pair-python-python, payload-symbols]" classname="A2A SLIMRPC Interop Suite" status="passed" time="1.120423444">
+              <system-err>&gt; Enter [BeforeEach] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:82 @ 07/10/26 14:17:25.273&#xA;&lt; Exit [BeforeEach] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:82 @ 07/10/26 14:17:25.273 (0s)&#xA;&gt; Enter [It] SLIMRPC client python calls server python and echoes the symbols payload - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:101 @ 07/10/26 14:17:25.273&#xA;&lt; Exit [It] SLIMRPC client python calls server python and echoes the symbols payload - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:101 @ 07/10/26 14:17:26.387 (1.114s)&#xA;&gt; Enter [DeferCleanup (Each)] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:183 @ 07/10/26 14:17:26.387&#xA;&lt; Exit [DeferCleanup (Each)] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:183 @ 07/10/26 14:17:26.393 (6ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python calls server python and echoes the long payload [suite-slim-a2a, slimrpc, behavior-echo, python-python, pair-python-python, payload-long]" classname="A2A SLIMRPC Interop Suite" status="passed" time="1.120928672">
+              <system-err>&gt; Enter [BeforeEach] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:82 @ 07/10/26 14:17:26.393&#xA;&lt; Exit [BeforeEach] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:82 @ 07/10/26 14:17:26.393 (0s)&#xA;&gt; Enter [It] SLIMRPC client python calls server python and echoes the long payload - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:101 @ 07/10/26 14:17:26.393&#xA;&lt; Exit [It] SLIMRPC client python calls server python and echoes the long payload - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:101 @ 07/10/26 14:17:27.509 (1.115s)&#xA;&gt; Enter [DeferCleanup (Each)] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:183 @ 07/10/26 14:17:27.509&#xA;&lt; Exit [DeferCleanup (Each)] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:183 @ 07/10/26 14:17:27.514 (5ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the message-only response from server python [suite-slim-a2a, slimrpc, behavior-message-only, python-python, pair-python-python, scenario-message-only]" classname="A2A SLIMRPC Interop Suite" status="passed" time="1.074384584">
+              <system-err>&gt; Enter [BeforeEach] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:82 @ 07/10/26 14:17:27.514&#xA;&lt; Exit [BeforeEach] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:82 @ 07/10/26 14:17:27.514 (0s)&#xA;&gt; Enter [It] SLIMRPC client python observes the message-only response from server python - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:116 @ 07/10/26 14:17:27.514&#xA;&lt; Exit [It] SLIMRPC client python observes the message-only response from server python - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:116 @ 07/10/26 14:17:28.583 (1.069s)&#xA;&gt; Enter [DeferCleanup (Each)] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:183 @ 07/10/26 14:17:28.583&#xA;&lt; Exit [DeferCleanup (Each)] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:183 @ 07/10/26 14:17:28.589 (5ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the task-failure response from server python [suite-slim-a2a, slimrpc, behavior-task-failure, python-python, pair-python-python, scenario-task-failure]" classname="A2A SLIMRPC Interop Suite" status="passed" time="1.075136934">
+              <system-err>&gt; Enter [BeforeEach] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:82 @ 07/10/26 14:17:28.589&#xA;&lt; Exit [BeforeEach] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:82 @ 07/10/26 14:17:28.589 (0s)&#xA;&gt; Enter [It] SLIMRPC client python observes the task-failure response from server python - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:116 @ 07/10/26 14:17:28.589&#xA;&lt; Exit [It] SLIMRPC client python observes the task-failure response from server python - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:116 @ 07/10/26 14:17:29.658 (1.069s)&#xA;&gt; Enter [DeferCleanup (Each)] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:183 @ 07/10/26 14:17:29.658&#xA;&lt; Exit [DeferCleanup (Each)] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:183 @ 07/10/26 14:17:29.664 (6ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the input-required response from server python [suite-slim-a2a, slimrpc, behavior-input-required, python-python, pair-python-python, scenario-input-required]" classname="A2A SLIMRPC Interop Suite" status="passed" time="1.279758733">
+              <system-err>&gt; Enter [BeforeEach] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:82 @ 07/10/26 14:17:29.664&#xA;&lt; Exit [BeforeEach] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:82 @ 07/10/26 14:17:29.664 (0s)&#xA;&gt; Enter [It] SLIMRPC client python observes the input-required response from server python - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:116 @ 07/10/26 14:17:29.664&#xA;&lt; Exit [It] SLIMRPC client python observes the input-required response from server python - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:116 @ 07/10/26 14:17:30.938 (1.274s)&#xA;&gt; Enter [DeferCleanup (Each)] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:183 @ 07/10/26 14:17:30.938&#xA;&lt; Exit [DeferCleanup (Each)] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:183 @ 07/10/26 14:17:30.944 (6ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the streaming response from server python [suite-slim-a2a, slimrpc, behavior-streaming, python-python, pair-python-python, scenario-streaming]" classname="A2A SLIMRPC Interop Suite" status="passed" time="1.076620246">
+              <system-err>&gt; Enter [BeforeEach] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:82 @ 07/10/26 14:17:30.944&#xA;&lt; Exit [BeforeEach] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:82 @ 07/10/26 14:17:30.944 (0s)&#xA;&gt; Enter [It] SLIMRPC client python observes the streaming response from server python - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:116 @ 07/10/26 14:17:30.944&#xA;&lt; Exit [It] SLIMRPC client python observes the streaming response from server python - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:116 @ 07/10/26 14:17:32.014 (1.07s)&#xA;&gt; Enter [DeferCleanup (Each)] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:183 @ 07/10/26 14:17:32.014&#xA;&lt; Exit [DeferCleanup (Each)] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:183 @ 07/10/26 14:17:32.02 (6ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the task-cancel response from server python [suite-slim-a2a, slimrpc, behavior-task-cancel, python-python, pair-python-python, scenario-task-cancel]" classname="A2A SLIMRPC Interop Suite" status="passed" time="1.201218766">
+              <system-err>&gt; Enter [BeforeEach] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:82 @ 07/10/26 14:17:32.02&#xA;&lt; Exit [BeforeEach] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:82 @ 07/10/26 14:17:32.021 (0s)&#xA;&gt; Enter [It] SLIMRPC client python observes the task-cancel response from server python - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:116 @ 07/10/26 14:17:32.021&#xA;&lt; Exit [It] SLIMRPC client python observes the task-cancel response from server python - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:116 @ 07/10/26 14:17:33.217 (1.196s)&#xA;&gt; Enter [DeferCleanup (Each)] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:183 @ 07/10/26 14:17:33.217&#xA;&lt; Exit [DeferCleanup (Each)] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:183 @ 07/10/26 14:17:33.222 (5ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the multi-turn response from server python [suite-slim-a2a, slimrpc, behavior-multi-turn, python-python, pair-python-python, scenario-multi-turn]" classname="A2A SLIMRPC Interop Suite" status="passed" time="1.158403573">
+              <system-err>&gt; Enter [BeforeEach] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:82 @ 07/10/26 14:17:33.222&#xA;&lt; Exit [BeforeEach] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:82 @ 07/10/26 14:17:33.223 (1ms)&#xA;&gt; Enter [It] SLIMRPC client python observes the multi-turn response from server python - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:116 @ 07/10/26 14:17:33.223&#xA;&lt; Exit [It] SLIMRPC client python observes the multi-turn response from server python - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:116 @ 07/10/26 14:17:34.374 (1.151s)&#xA;&gt; Enter [DeferCleanup (Each)] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:183 @ 07/10/26 14:17:34.374&#xA;&lt; Exit [DeferCleanup (Each)] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:183 @ 07/10/26 14:17:34.38 (6ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes a completed task with an echoed artifact from server python [suite-slim-a2a, slimrpc, behavior-lifecycle, python-python, pair-python-python]" classname="A2A SLIMRPC Interop Suite" status="passed" time="1.076787864">
+              <system-err>&gt; Enter [BeforeEach] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:82 @ 07/10/26 14:17:34.38&#xA;&lt; Exit [BeforeEach] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:82 @ 07/10/26 14:17:34.38 (0s)&#xA;&gt; Enter [It] SLIMRPC client python observes a completed task with an echoed artifact from server python - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:146 @ 07/10/26 14:17:34.38&#xA;&lt; Exit [It] SLIMRPC client python observes a completed task with an echoed artifact from server python - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:146 @ 07/10/26 14:17:35.451 (1.071s)&#xA;&gt; Enter [DeferCleanup (Each)] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:183 @ 07/10/26 14:17:35.451&#xA;&lt; Exit [DeferCleanup (Each)] A2A SLIMRPC interoperability - /home/runner/work/csit/csit/integrations/agntcy-a2a-slimrpc/tests/matrix_test.go:183 @ 07/10/26 14:17:35.457 (6ms)&#xA;</system-err>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet calls server python and echoes the ascii payload [suite-slim-a2a, slimrpc, behavior-echo, dotnet-python, pair-dotnet-python, payload-ascii]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet calls server python and echoes the unicode payload [suite-slim-a2a, slimrpc, behavior-echo, dotnet-python, pair-dotnet-python, payload-unicode]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet calls server python and echoes the symbols payload [suite-slim-a2a, slimrpc, behavior-echo, dotnet-python, pair-dotnet-python, payload-symbols]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet calls server python and echoes the long payload [suite-slim-a2a, slimrpc, behavior-echo, dotnet-python, pair-dotnet-python, payload-long]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the message-only response from server python [suite-slim-a2a, slimrpc, behavior-message-only, dotnet-python, pair-dotnet-python, scenario-message-only]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the task-failure response from server python [suite-slim-a2a, slimrpc, behavior-task-failure, dotnet-python, pair-dotnet-python, scenario-task-failure]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the input-required response from server python [suite-slim-a2a, slimrpc, behavior-input-required, dotnet-python, pair-dotnet-python, scenario-input-required]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the streaming response from server python [suite-slim-a2a, slimrpc, behavior-streaming, dotnet-python, pair-dotnet-python, scenario-streaming]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the task-cancel response from server python [suite-slim-a2a, slimrpc, behavior-task-cancel, dotnet-python, pair-dotnet-python, scenario-task-cancel]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the multi-turn response from server python [suite-slim-a2a, slimrpc, behavior-multi-turn, dotnet-python, pair-dotnet-python, scenario-multi-turn]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes a completed task with an echoed artifact from server python [suite-slim-a2a, slimrpc, behavior-lifecycle, dotnet-python, pair-dotnet-python]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java calls server python and echoes the ascii payload [suite-slim-a2a, slimrpc, behavior-echo, java-python, pair-java-python, payload-ascii]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java calls server python and echoes the unicode payload [suite-slim-a2a, slimrpc, behavior-echo, java-python, pair-java-python, payload-unicode]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java calls server python and echoes the symbols payload [suite-slim-a2a, slimrpc, behavior-echo, java-python, pair-java-python, payload-symbols]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java calls server python and echoes the long payload [suite-slim-a2a, slimrpc, behavior-echo, java-python, pair-java-python, payload-long]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the message-only response from server python [suite-slim-a2a, slimrpc, behavior-message-only, java-python, pair-java-python, scenario-message-only]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the task-failure response from server python [suite-slim-a2a, slimrpc, behavior-task-failure, java-python, pair-java-python, scenario-task-failure]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the input-required response from server python [suite-slim-a2a, slimrpc, behavior-input-required, java-python, pair-java-python, scenario-input-required]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the streaming response from server python [suite-slim-a2a, slimrpc, behavior-streaming, java-python, pair-java-python, scenario-streaming]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the task-cancel response from server python [suite-slim-a2a, slimrpc, behavior-task-cancel, java-python, pair-java-python, scenario-task-cancel]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the multi-turn response from server python [suite-slim-a2a, slimrpc, behavior-multi-turn, java-python, pair-java-python, scenario-multi-turn]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes a completed task with an echoed artifact from server python [suite-slim-a2a, slimrpc, behavior-lifecycle, java-python, pair-java-python]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go calls server dotnet and echoes the ascii payload [suite-slim-a2a, slimrpc, behavior-echo, go-dotnet, pair-go-dotnet, payload-ascii]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go calls server dotnet and echoes the unicode payload [suite-slim-a2a, slimrpc, behavior-echo, go-dotnet, pair-go-dotnet, payload-unicode]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go calls server dotnet and echoes the symbols payload [suite-slim-a2a, slimrpc, behavior-echo, go-dotnet, pair-go-dotnet, payload-symbols]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go calls server dotnet and echoes the long payload [suite-slim-a2a, slimrpc, behavior-echo, go-dotnet, pair-go-dotnet, payload-long]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the message-only response from server dotnet [suite-slim-a2a, slimrpc, behavior-message-only, go-dotnet, pair-go-dotnet, scenario-message-only]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the task-failure response from server dotnet [suite-slim-a2a, slimrpc, behavior-task-failure, go-dotnet, pair-go-dotnet, scenario-task-failure]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the input-required response from server dotnet [suite-slim-a2a, slimrpc, behavior-input-required, go-dotnet, pair-go-dotnet, scenario-input-required]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the streaming response from server dotnet [suite-slim-a2a, slimrpc, behavior-streaming, go-dotnet, pair-go-dotnet, scenario-streaming]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the task-cancel response from server dotnet [suite-slim-a2a, slimrpc, behavior-task-cancel, go-dotnet, pair-go-dotnet, scenario-task-cancel]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the multi-turn response from server dotnet [suite-slim-a2a, slimrpc, behavior-multi-turn, go-dotnet, pair-go-dotnet, scenario-multi-turn]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes a completed task with an echoed artifact from server dotnet [suite-slim-a2a, slimrpc, behavior-lifecycle, go-dotnet, pair-go-dotnet]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python calls server dotnet and echoes the ascii payload [suite-slim-a2a, slimrpc, behavior-echo, python-dotnet, pair-python-dotnet, payload-ascii]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python calls server dotnet and echoes the unicode payload [suite-slim-a2a, slimrpc, behavior-echo, python-dotnet, pair-python-dotnet, payload-unicode]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python calls server dotnet and echoes the symbols payload [suite-slim-a2a, slimrpc, behavior-echo, python-dotnet, pair-python-dotnet, payload-symbols]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python calls server dotnet and echoes the long payload [suite-slim-a2a, slimrpc, behavior-echo, python-dotnet, pair-python-dotnet, payload-long]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the message-only response from server dotnet [suite-slim-a2a, slimrpc, behavior-message-only, python-dotnet, pair-python-dotnet, scenario-message-only]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the task-failure response from server dotnet [suite-slim-a2a, slimrpc, behavior-task-failure, python-dotnet, pair-python-dotnet, scenario-task-failure]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the input-required response from server dotnet [suite-slim-a2a, slimrpc, behavior-input-required, python-dotnet, pair-python-dotnet, scenario-input-required]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the streaming response from server dotnet [suite-slim-a2a, slimrpc, behavior-streaming, python-dotnet, pair-python-dotnet, scenario-streaming]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the task-cancel response from server dotnet [suite-slim-a2a, slimrpc, behavior-task-cancel, python-dotnet, pair-python-dotnet, scenario-task-cancel]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the multi-turn response from server dotnet [suite-slim-a2a, slimrpc, behavior-multi-turn, python-dotnet, pair-python-dotnet, scenario-multi-turn]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes a completed task with an echoed artifact from server dotnet [suite-slim-a2a, slimrpc, behavior-lifecycle, python-dotnet, pair-python-dotnet]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet calls server dotnet and echoes the ascii payload [suite-slim-a2a, slimrpc, behavior-echo, dotnet-dotnet, pair-dotnet-dotnet, payload-ascii]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet calls server dotnet and echoes the unicode payload [suite-slim-a2a, slimrpc, behavior-echo, dotnet-dotnet, pair-dotnet-dotnet, payload-unicode]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet calls server dotnet and echoes the symbols payload [suite-slim-a2a, slimrpc, behavior-echo, dotnet-dotnet, pair-dotnet-dotnet, payload-symbols]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet calls server dotnet and echoes the long payload [suite-slim-a2a, slimrpc, behavior-echo, dotnet-dotnet, pair-dotnet-dotnet, payload-long]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the message-only response from server dotnet [suite-slim-a2a, slimrpc, behavior-message-only, dotnet-dotnet, pair-dotnet-dotnet, scenario-message-only]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the task-failure response from server dotnet [suite-slim-a2a, slimrpc, behavior-task-failure, dotnet-dotnet, pair-dotnet-dotnet, scenario-task-failure]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the input-required response from server dotnet [suite-slim-a2a, slimrpc, behavior-input-required, dotnet-dotnet, pair-dotnet-dotnet, scenario-input-required]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the streaming response from server dotnet [suite-slim-a2a, slimrpc, behavior-streaming, dotnet-dotnet, pair-dotnet-dotnet, scenario-streaming]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the task-cancel response from server dotnet [suite-slim-a2a, slimrpc, behavior-task-cancel, dotnet-dotnet, pair-dotnet-dotnet, scenario-task-cancel]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the multi-turn response from server dotnet [suite-slim-a2a, slimrpc, behavior-multi-turn, dotnet-dotnet, pair-dotnet-dotnet, scenario-multi-turn]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes a completed task with an echoed artifact from server dotnet [suite-slim-a2a, slimrpc, behavior-lifecycle, dotnet-dotnet, pair-dotnet-dotnet]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java calls server dotnet and echoes the ascii payload [suite-slim-a2a, slimrpc, behavior-echo, java-dotnet, pair-java-dotnet, payload-ascii]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java calls server dotnet and echoes the unicode payload [suite-slim-a2a, slimrpc, behavior-echo, java-dotnet, pair-java-dotnet, payload-unicode]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java calls server dotnet and echoes the symbols payload [suite-slim-a2a, slimrpc, behavior-echo, java-dotnet, pair-java-dotnet, payload-symbols]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java calls server dotnet and echoes the long payload [suite-slim-a2a, slimrpc, behavior-echo, java-dotnet, pair-java-dotnet, payload-long]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the message-only response from server dotnet [suite-slim-a2a, slimrpc, behavior-message-only, java-dotnet, pair-java-dotnet, scenario-message-only]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the task-failure response from server dotnet [suite-slim-a2a, slimrpc, behavior-task-failure, java-dotnet, pair-java-dotnet, scenario-task-failure]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the input-required response from server dotnet [suite-slim-a2a, slimrpc, behavior-input-required, java-dotnet, pair-java-dotnet, scenario-input-required]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the streaming response from server dotnet [suite-slim-a2a, slimrpc, behavior-streaming, java-dotnet, pair-java-dotnet, scenario-streaming]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the task-cancel response from server dotnet [suite-slim-a2a, slimrpc, behavior-task-cancel, java-dotnet, pair-java-dotnet, scenario-task-cancel]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the multi-turn response from server dotnet [suite-slim-a2a, slimrpc, behavior-multi-turn, java-dotnet, pair-java-dotnet, scenario-multi-turn]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes a completed task with an echoed artifact from server dotnet [suite-slim-a2a, slimrpc, behavior-lifecycle, java-dotnet, pair-java-dotnet]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go calls server java and echoes the ascii payload [suite-slim-a2a, slimrpc, behavior-echo, go-java, pair-go-java, payload-ascii]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go calls server java and echoes the unicode payload [suite-slim-a2a, slimrpc, behavior-echo, go-java, pair-go-java, payload-unicode]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go calls server java and echoes the symbols payload [suite-slim-a2a, slimrpc, behavior-echo, go-java, pair-go-java, payload-symbols]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go calls server java and echoes the long payload [suite-slim-a2a, slimrpc, behavior-echo, go-java, pair-go-java, payload-long]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the message-only response from server java [suite-slim-a2a, slimrpc, behavior-message-only, go-java, pair-go-java, scenario-message-only]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the task-failure response from server java [suite-slim-a2a, slimrpc, behavior-task-failure, go-java, pair-go-java, scenario-task-failure]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the input-required response from server java [suite-slim-a2a, slimrpc, behavior-input-required, go-java, pair-go-java, scenario-input-required]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the streaming response from server java [suite-slim-a2a, slimrpc, behavior-streaming, go-java, pair-go-java, scenario-streaming]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the task-cancel response from server java [suite-slim-a2a, slimrpc, behavior-task-cancel, go-java, pair-go-java, scenario-task-cancel]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes the multi-turn response from server java [suite-slim-a2a, slimrpc, behavior-multi-turn, go-java, pair-go-java, scenario-multi-turn]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client go observes a completed task with an echoed artifact from server java [suite-slim-a2a, slimrpc, behavior-lifecycle, go-java, pair-go-java]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python calls server java and echoes the ascii payload [suite-slim-a2a, slimrpc, behavior-echo, python-java, pair-python-java, payload-ascii]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python calls server java and echoes the unicode payload [suite-slim-a2a, slimrpc, behavior-echo, python-java, pair-python-java, payload-unicode]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python calls server java and echoes the symbols payload [suite-slim-a2a, slimrpc, behavior-echo, python-java, pair-python-java, payload-symbols]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python calls server java and echoes the long payload [suite-slim-a2a, slimrpc, behavior-echo, python-java, pair-python-java, payload-long]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the message-only response from server java [suite-slim-a2a, slimrpc, behavior-message-only, python-java, pair-python-java, scenario-message-only]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the task-failure response from server java [suite-slim-a2a, slimrpc, behavior-task-failure, python-java, pair-python-java, scenario-task-failure]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the input-required response from server java [suite-slim-a2a, slimrpc, behavior-input-required, python-java, pair-python-java, scenario-input-required]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the streaming response from server java [suite-slim-a2a, slimrpc, behavior-streaming, python-java, pair-python-java, scenario-streaming]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the task-cancel response from server java [suite-slim-a2a, slimrpc, behavior-task-cancel, python-java, pair-python-java, scenario-task-cancel]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes the multi-turn response from server java [suite-slim-a2a, slimrpc, behavior-multi-turn, python-java, pair-python-java, scenario-multi-turn]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client python observes a completed task with an echoed artifact from server java [suite-slim-a2a, slimrpc, behavior-lifecycle, python-java, pair-python-java]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet calls server java and echoes the ascii payload [suite-slim-a2a, slimrpc, behavior-echo, dotnet-java, pair-dotnet-java, payload-ascii]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet calls server java and echoes the unicode payload [suite-slim-a2a, slimrpc, behavior-echo, dotnet-java, pair-dotnet-java, payload-unicode]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet calls server java and echoes the symbols payload [suite-slim-a2a, slimrpc, behavior-echo, dotnet-java, pair-dotnet-java, payload-symbols]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet calls server java and echoes the long payload [suite-slim-a2a, slimrpc, behavior-echo, dotnet-java, pair-dotnet-java, payload-long]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the message-only response from server java [suite-slim-a2a, slimrpc, behavior-message-only, dotnet-java, pair-dotnet-java, scenario-message-only]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the task-failure response from server java [suite-slim-a2a, slimrpc, behavior-task-failure, dotnet-java, pair-dotnet-java, scenario-task-failure]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the input-required response from server java [suite-slim-a2a, slimrpc, behavior-input-required, dotnet-java, pair-dotnet-java, scenario-input-required]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the streaming response from server java [suite-slim-a2a, slimrpc, behavior-streaming, dotnet-java, pair-dotnet-java, scenario-streaming]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the task-cancel response from server java [suite-slim-a2a, slimrpc, behavior-task-cancel, dotnet-java, pair-dotnet-java, scenario-task-cancel]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes the multi-turn response from server java [suite-slim-a2a, slimrpc, behavior-multi-turn, dotnet-java, pair-dotnet-java, scenario-multi-turn]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client dotnet observes a completed task with an echoed artifact from server java [suite-slim-a2a, slimrpc, behavior-lifecycle, dotnet-java, pair-dotnet-java]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java calls server java and echoes the ascii payload [suite-slim-a2a, slimrpc, behavior-echo, java-java, pair-java-java, payload-ascii]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java calls server java and echoes the unicode payload [suite-slim-a2a, slimrpc, behavior-echo, java-java, pair-java-java, payload-unicode]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java calls server java and echoes the symbols payload [suite-slim-a2a, slimrpc, behavior-echo, java-java, pair-java-java, payload-symbols]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java calls server java and echoes the long payload [suite-slim-a2a, slimrpc, behavior-echo, java-java, pair-java-java, payload-long]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the message-only response from server java [suite-slim-a2a, slimrpc, behavior-message-only, java-java, pair-java-java, scenario-message-only]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the task-failure response from server java [suite-slim-a2a, slimrpc, behavior-task-failure, java-java, pair-java-java, scenario-task-failure]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the input-required response from server java [suite-slim-a2a, slimrpc, behavior-input-required, java-java, pair-java-java, scenario-input-required]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the streaming response from server java [suite-slim-a2a, slimrpc, behavior-streaming, java-java, pair-java-java, scenario-streaming]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the task-cancel response from server java [suite-slim-a2a, slimrpc, behavior-task-cancel, java-java, pair-java-java, scenario-task-cancel]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes the multi-turn response from server java [suite-slim-a2a, slimrpc, behavior-multi-turn, java-java, pair-java-java, scenario-multi-turn]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+          <testcase name="[It] A2A SLIMRPC interoperability SLIMRPC client java observes a completed task with an echoed artifact from server java [suite-slim-a2a, slimrpc, behavior-lifecycle, java-java, pair-java-java]" classname="A2A SLIMRPC Interop Suite" status="skipped" time="0">
+              <skipped message="skipped"></skipped>
+          </testcase>
+      </testsuite>
+  </testsuites>

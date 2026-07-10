@@ -16,11 +16,11 @@
       "name": "A2A SlimRPC interoperability",
       "workflow_file": "test-a2a-slimrpc.yaml",
       "report_path": "a2a-slimrpc/",
-      "last_run_id": "",
-      "last_run_conclusion": "",
-      "last_run_updated_at": "",
-      "published_report_run_id": "",
-      "published_report_updated_at": ""
+      "last_run_id": "29099090667",
+      "last_run_conclusion": "success",
+      "last_run_updated_at": "2026-07-10T14:18:37Z",
+      "published_report_run_id": "29099090667",
+      "published_report_updated_at": "2026-07-10T14:18:37Z"
     },
     {
       "id": "test-slim-integration",
