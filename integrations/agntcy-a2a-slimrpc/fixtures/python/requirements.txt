@@ -3,7 +3,9 @@
 # CSIT_SLIM_PYTHON_REQUIREMENTS (see README) and recreate `.cache/csit-slim-venv`.
 # 0.6.0 is the first release whose generated SLIMRPC handlers subclass the slim-bindings 1.4
 # UniFFI traits (UnaryUnaryHandler/UnaryStreamHandler); 0.5.0 server registration fails on 1.4.x.
-slima2a>=0.6.0,<0.7
+# Pinned to the a2a-pkg-bump branch (PR agntcy/slim-a2a-python#24) which bumps a2a-sdk to 1.1.0.
+# Switch back to a PyPI version range once that release is published.
+slima2a @ git+https://github.com/agntcy/slim-a2a-python.git@a2a-pkg-bump
 # Align with fixtures/go slim-bindings-go pin for Go↔Python SLIMRPC interop (released slim family).
 slim-bindings>=1.4.1,<1.5.0
 # a2a-sdk (pulled by slima2a) imports packaging

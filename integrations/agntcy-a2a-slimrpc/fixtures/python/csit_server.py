@@ -71,6 +71,7 @@ async def main() -> None:
     handler = DefaultRequestHandler(
         agent_executor=agent_executor,
         task_store=task_store,
+        agent_card=agent_card,
     )
 
     server = slim_bindings.Server.new_with_connection(local_app, local_name, conn_id)

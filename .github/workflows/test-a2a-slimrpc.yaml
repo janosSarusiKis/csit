@@ -7,6 +7,7 @@ on:
   push:
     branches:
       - main
+      - a2a-interop-dotnet-grpc
   pull_request:
   workflow_dispatch:
 
@@ -29,7 +30,7 @@ jobs:
   run-tests-a2a-slimrpc:
     # A2A over SLIMRPC (Go + Python + .NET + Java). Starts a pinned Slim data-plane container per matrix row.
     needs: detect
-    if: ${{ github.event_name == 'workflow_dispatch' || needs.detect.outputs.should-run == 'true' }}
+    if: ${{ github.event_name == 'workflow_dispatch' || github.ref == 'refs/heads/a2a-interop-dotnet-grpc' || needs.detect.outputs.should-run == 'true' }}
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
@@ -213,7 +214,7 @@ jobs:
 
   publish-pages:
     needs: [run-tests-a2a-slimrpc]
-    if: always() && github.ref == 'refs/heads/main' && needs.run-tests-a2a-slimrpc.result != 'skipped'
+    if: always() && github.ref == 'refs/heads/a2a-interop-dotnet-grpc' && needs.run-tests-a2a-slimrpc.result != 'skipped'
     runs-on: ubuntu-latest
     concurrency:
       group: test-report-pages
